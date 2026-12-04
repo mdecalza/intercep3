@@ -260,6 +260,7 @@ map MAP22
 	partime = 0
 
 	next = "MAP23"
+	nextsecret = "MAP26"
 }
 
 map MAP23
@@ -323,6 +324,19 @@ map MAP25
 
 	endgame = true
 	endpic = "CREDIT"
+}
+
+map MAP26
+{
+	levelname = "The Triangle"
+	author = "Moustachio"
+	label = "E2M6"
+	levelpic = "CWILV26"
+	skytexture = "SKY-B06"
+	music = "D_E2M6"  // MIDI: "Equal Knots" by Razzmatazz!
+	partime = 0
+
+	next = "MAP23"
 }
 
 // EPISODE 3
@@ -731,6 +745,21 @@ map MAP61
 	music = "D_E6M1"  // MIDI: "HeadBangrr" by FlamingoGazzoline
 	partime = 0
 
+	intertext = "In order to save Earth, you were able",
+		"to strike a deal with the wretched",
+		"Baphomet. He'll rebuild the",
+		"dimensional guillotine and get you",
+		"back to your time... and in",
+		"exchange, his freedom.",
+		"",
+		"With no other option, you",
+		"escape back to your time through",
+		"Baphomet's rift. You learn that",
+		"Barbat.OS has teleported his",
+		"mainframe to Enceladus, a moon",
+		"of Saturn, where you arrive in",
+		"search of his lair."
+
 	episode = "M_EPI6", "Enceladus", "e"
 
 	next = "MAP62"
@@ -747,6 +776,7 @@ map MAP62
 	partime = 0
 
 	next = "MAP63"
+	nextsecret = "MAP67"
 }
 
 map MAP63
@@ -759,9 +789,11 @@ map MAP63
 	music = "D_E6M3"  // MIDI: "Main Code" by Korp
 	partime = 0
 
-	intertext = ""
+	intertext = "Thank you for playing the beta of Interception III!",
+		"Come back Dec. 21 for more levels, and a real ending!"
 
-	next = "MAP67"
+	endgame = true
+	endcast = true
 }
 
 map MAP67
@@ -773,8 +805,5 @@ map MAP67
 	skytexture = "SKY4"
 	music = "D_E6M7"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
 
-	next = "MAP01"
-
-	endgame = true
-	endcast = true
+	next = "MAP63"
 }

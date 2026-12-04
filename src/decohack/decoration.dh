@@ -2198,3 +2198,33 @@ thing 304 "Small fountain"
 			Loop
 	}
 }
+
+thing 332 "Satellite dish"
+{
+	//$category Decoration/Urban
+	ednum 6124
+
+	health 1000
+	radius 64
+	height 192
+	damage 10
+	mass 10000
+
+	+SOLID
+	+SHOOTABLE
+	+NOBLOOD
+
+	States
+	{
+		Spawn:
+			SATL A -1
+			Stop
+		Death:
+			SATL A 4 A_Fall
+			SATL A 8 A_Mushroom(0.5)
+			SATL A 8 A_Mushroom(1.0)
+			SATL A 8 A_Mushroom(1.5)
+			SATL A 8 A_Mushroom(2.0)
+			Stop
+	}
+}
