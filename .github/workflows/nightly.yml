@@ -38,13 +38,13 @@ jobs:
 
     - name: Set up DoomMake
       run: |
-        wget https://github.com/MTrop/DoomTools/releases/download/2026.03.27-RELEASE/doomtools-bash-2026.03.27.012840705.tar.gz
-        tar -xvf doomtools-bash-2026.03.27.012840705.tar.gz
+        wget https://github.com/MTrop/DoomTools/releases/download/2026.11.22-RELEASE/doomtools-bash-2026.11.22.174842963.tar.gz
+        tar -xvf doomtools-bash-2026.11.22.174842963.tar.gz
         chmod +x doommake
         sudo mv doommake /usr/local/bin/
         sudo mv dimgconv /usr/local/bin/
         mkdir /usr/local/bin/jar
-        sudo mv jar/doomtools-2026.03.27.012840705.jar /usr/local/bin/jar/
+        sudo mv jar/doomtools-2026.11.22.174842963.jar /usr/local/bin/jar/
 
     - name: Build
       # Build your program with the given configuration. Note that --config is needed because the default Windows generator is a multi-config generator (Visual Studio generator).
