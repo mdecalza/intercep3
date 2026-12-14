@@ -997,3 +997,176 @@ thing 331 : thing 27 "Icon of Sin Eyes"
 			Stop
 	}
 }
+
+thing 333 "Barbat.OS 1.666"
+{
+	//$category Monsters/Boss
+	ednum 6125
+
+	health 5000
+	radius 32
+	height 128
+	speed 0
+	painchance 10
+	reactiontime 10
+	mass 100000
+
+	+SOLID
+	+SHOOTABLE
+	+NOBLOOD
+
+	States
+	{
+		Spawn:
+			SP43 A 10 A_Look
+			Loop
+		See:
+			SP43 A 100 A_PlaySound("BOSSIT", 1)
+			Goto Chase
+		Chase:
+			SP43 A 8 A_Chase
+			Loop
+		Missile:
+			SP43 A 10 {
+				A_BrainSpit
+				A_BrainSpit
+			}
+			SP43 A 10
+			Goto Chase
+		Pain:
+			SP43 A 10
+			Goto Chase
+		Death:
+			SP43 C 10 A_PlaySound("BOSDTH", 1)
+			SP43 C 10
+			SP43 C 10 A_BrainDie
+			Stop
+	}
+}
+
+thing 334 "Barbat.OS CPU Power Supply 1"
+{
+	//$category Monsters/Boss
+	ednum 6126
+
+	health 1000
+	radius 16
+	height 128
+	painchance 0
+	mass 100000
+
+	+SOLID
+	+SHOOTABLE
+	+NOBLOOD
+
+	States
+	{
+		Spawn:
+			PSUP A 300 Bright
+			PSUP BCDEFGHIJKL 2 Bright
+			Loop
+		Pain:
+			PSUP A 35 Bright
+			Goto Spawn
+		Death:
+			PSUP A 100 A_PlaySound("BOSDTH", 1)
+			PSUP A 10 A_LineEffect(112, 6661)
+			PSUP A 10 A_LineEffect(170, 6666)
+			PSUP A 10
+			PSUP A -1
+			Stop
+	}
+}
+
+thing 335 : thing 334 "Barbat.OS CPU Power Supply 2"
+{
+	//$category Monsters/Boss
+	ednum 6127
+
+	States
+	{
+		Death:
+			PSUP A 100 A_PlaySound("BOSDTH", 1)
+			PSUP A 10 A_LineEffect(112, 6662)
+			PSUP A 10 A_LineEffect(170, 6667)
+			PSUP A 10
+			PSUP A -1
+			Stop
+	}
+}
+
+thing 336 "Barbat.OS Turret"
+{
+	//$category Monsters/Boss
+	ednum 6128
+
+	health 250
+	radius 16
+	height 48
+	speed 0
+	mass 100000
+
+	+SPAWNCEILING
+	+SOLID
+	+SHOOTABLE
+	+NOBLOOD
+	+NOGRAVITY
+
+	States
+	{
+		Spawn:
+			SP43 A 10 Bright A_Look
+			Loop
+		See:
+			SP43 A 4 Bright A_Chase
+			Loop
+		Pain:
+			SP43 A 10 Bright
+			Goto See
+		Missile:
+			SP43 A 4 Bright A_MonsterProjectile(37)
+			Goto See
+		Death:
+			SP43 C 10 A_Fall
+			SP43 C -1
+			Stop
+	}
+}
+
+thing 337 "Barbat.OS CPU Core"
+{
+	//$category Monsters/Boss
+	ednum 6129
+
+	health 250
+	radius 16
+	height 128
+	painchance 0
+	mass 100000
+
+	+SOLID
+	+SHOOTABLE
+	+NOBLOOD
+
+	States
+	{
+		Spawn:
+			CORE ABCD 4 Bright
+			Loop
+		Pain:
+			CORE A 15 Bright
+			Goto Spawn
+		Death:
+			CORE E 0 {
+				A_Fall
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+			}
+			CORE E 100 A_PlaySound("BOSDTH", 1)
+			CORE E 10 A_KeenDie
+			CORE E -1
+			Stop
+	}
+}

@@ -933,7 +933,12 @@ thing 194 "Glass techno column"
 			SP43 A 0 A_Pain
 			Goto Spawn
 		Death:
-			SP43 C 0 A_Scream
+			SP43 C 0 {
+				A_Scream
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+			}
 			Goto DeadLoop
 		DeadLoop:
 			SP43 C 31
@@ -1931,7 +1936,7 @@ thing 291 "Fire extinguisher"
 	radius 6
 	height 56
 	painchance 256
-	mass 10000
+	mass 100000
 
 	+SOLID
 	+NOBLOOD
@@ -1963,15 +1968,36 @@ thing 292 "Drink glass"
 	//$category Decoration/Urban
 	ednum 6108
 
+	health 10
 	radius 8
 	height 14
+	painchance 256
+	mass 250
 
-	+NOBLOCKMAP
+	-SOLID
+	+SHOOTABLE
+	-NOBLOCKMAP
+	+NOBLOOD
+	-NOGRAVITY
+
+	painsound "FRE005"
+	deathsound "FRE006"
 
 	States
 	{
 		Spawn:
 			SPB4 A -1
+			Stop
+		Pain:
+			SPB4 A 0 A_Pain
+			Goto Spawn
+		Death:
+			SPB4 A 0 {
+				A_Fall
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_Scream
+			}
 			Stop
 	}
 }
@@ -1981,15 +2007,36 @@ thing 293 "Small bottle"
 	//$category Decoration/Urban
 	ednum 6109
 
+	health 10
 	radius 8
 	height 14
+	painchance 256
+	mass 250
 
-	+NOBLOCKMAP
+	-SOLID
+	+SHOOTABLE
+	-NOBLOCKMAP
+	+NOBLOOD
+	-NOGRAVITY
+
+	painsound "FRE005"
+	deathsound "FRE006"
 
 	States
 	{
 		Spawn:
 			SPB5 A -1
+			Stop
+		Pain:
+			SPB5 A 0 A_Pain
+			Goto Spawn
+		Death:
+			SPB5 A 0 {
+				A_Fall
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_Scream
+			}
 			Stop
 	}
 }
@@ -1999,15 +2046,36 @@ thing 294 "Large bottle"
 	//$category Decoration/Urban
 	ednum 6110
 
+	health 10
 	radius 8
 	height 24
+	painchance 256
+	mass 250
 
-	+NOBLOCKMAP
+	-SOLID
+	+SHOOTABLE
+	-NOBLOCKMAP
+	+NOBLOOD
+	-NOGRAVITY
+
+	painsound "FRE005"
+	deathsound "FRE006"
 
 	States
 	{
 		Spawn:
 			SPB6 A -1
+			Stop
+		Pain:
+			SPB6 A 0 A_Pain
+			Goto Spawn
+		Death:
+			SPB6 A 0 {
+				A_Fall
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_Scream
+			}
 			Stop
 	}
 }
@@ -2017,15 +2085,36 @@ thing 295 "Large bottle 2"
 	//$category Decoration/Urban
 	ednum 6111
 
+	health 10
 	radius 8
 	height 24
+	painchance 256
+	mass 250
 
-	+NOBLOCKMAP
+	-SOLID
+	+SHOOTABLE
+	-NOBLOCKMAP
+	+NOBLOOD
+	-NOGRAVITY
+
+	painsound "FRE005"
+	deathsound "FRE006"
 
 	States
 	{
 		Spawn:
 			SPB7 A -1
+			Stop
+		Pain:
+			SPB7 A 0 A_Pain
+			Goto Spawn
+		Death:
+			SPB7 A 0 {
+				A_Fall
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_Scream
+			}
 			Stop
 	}
 }
@@ -2071,10 +2160,20 @@ thing 298 "Coffee cup"
 	//$category Decoration/Urban
 	ednum 6114
 
+	health 10
 	radius 8
 	height 7
+	painchance 256
+	mass 250
 
-	+NOBLOCKMAP
+	-SOLID
+	+SHOOTABLE
+	-NOBLOCKMAP
+	+NOBLOOD
+	-NOGRAVITY
+
+	painsound "FRE005"
+	deathsound "FRE006"
 
 	States
 	{
@@ -2085,6 +2184,17 @@ thing 298 "Coffee cup"
 			Stop
 		Alt:
 			SPC1 A -1
+			Stop
+		Pain:
+			SPC0 A 0 A_Pain
+			Goto Spawn
+		Death:
+			SPC0 A 0 {
+				A_Fall
+				A_SpawnObject(339)
+				A_SpawnObject(339)
+				A_Scream
+			}
 			Stop
 	}
 }
@@ -2208,7 +2318,7 @@ thing 332 "Satellite dish"
 	radius 64
 	height 192
 	damage 10
-	mass 10000
+	mass 100000
 
 	+SOLID
 	+SHOOTABLE
