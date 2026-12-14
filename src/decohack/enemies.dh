@@ -976,8 +976,8 @@ thing 330 : thing 26 "One-Shot of Sin"
 	{
 		Death:
 			BBRN B 100 A_BrainScream
-			BBRN B 10 A_LineEffect(27762, 2006)
-			BBRN B 10 A_LineEffect(27810, 2001)
+			BBRN B 10 A_LineEffect(27763, 2006)
+			BBRN B 10 A_LineEffect(27811, 2001)
 			Stop
 	}
 }
@@ -1037,9 +1037,9 @@ thing 333 "Barbat.OS 1.666"
 			SP43 A 10
 			Goto Chase
 		Death:
-			SP43 C 10 A_PlaySound("BOSDTH", 1)
-			SP43 C 10
-			SP43 C 10 A_BrainDie
+			SP43 C 175 A_PlaySound("BOSDTH", 1)
+			SP43 C 350
+			SP43 C 0 A_BrainDie
 			Stop
 	}
 }
@@ -1069,11 +1069,22 @@ thing 334 "Barbat.OS CPU Power Supply 1"
 			PSUP A 35 Bright
 			Goto Spawn
 		Death:
-			PSUP A 100 A_PlaySound("BOSDTH", 1)
-			PSUP A 10 A_LineEffect(112, 6661)
-			PSUP A 10 A_LineEffect(170, 6666)
-			PSUP A 10
-			PSUP A -1
+			PSUP A 105 {
+				A_Fall
+				A_SpawnObject(260, 0.0, 8.0, 0.0, 64.0)
+				A_SpawnObject(260, 0.0, 8.0, 8.0, 64.0)
+				A_SpawnObject(260, 0.0, 8.0, 8.0, 64.0)
+				A_PlaySound("BOSDTH", 1)
+			}
+			PSUP A 175 {
+				A_LineEffect(139, 6666)
+				A_LineEffect(16411, 6661)
+			}
+			PSUP A 0 {
+				A_SpawnObject(334)
+				A_LineEffect(138, 6666)
+				A_LineEffect(15483, 6661)
+			}
 			Stop
 	}
 }
@@ -1086,11 +1097,22 @@ thing 335 : thing 334 "Barbat.OS CPU Power Supply 2"
 	States
 	{
 		Death:
-			PSUP A 100 A_PlaySound("BOSDTH", 1)
-			PSUP A 10 A_LineEffect(112, 6662)
-			PSUP A 10 A_LineEffect(170, 6667)
-			PSUP A 10
-			PSUP A -1
+			PSUP A 105 {
+				A_Fall
+				A_SpawnObject(260, 0.0, 0.0, -8.0, 64.0)
+				A_SpawnObject(260, 0.0, 0.0, -8.0, 64.0)
+				A_SpawnObject(260, 0.0, 0.0, -8.0, 64.0)
+				A_PlaySound("BOSDTH", 1)
+			}
+			PSUP A 175 {
+				A_LineEffect(139, 6667)
+				A_LineEffect(16411, 6662)
+			}
+			PSUP A 0 {
+				A_SpawnObject(335)
+				A_LineEffect(138, 6667)
+				A_LineEffect(15483, 6662)
+			}
 			Stop
 	}
 }
@@ -1102,7 +1124,7 @@ thing 336 "Barbat.OS Turret"
 
 	health 250
 	radius 16
-	height 48
+	height 0
 	speed 0
 	mass 100000
 
@@ -1115,20 +1137,22 @@ thing 336 "Barbat.OS Turret"
 	States
 	{
 		Spawn:
-			SP43 A 10 Bright A_Look
+			SPC8 A 10 A_Look
 			Loop
 		See:
-			SP43 A 4 Bright A_Chase
+			SPC8 A 4 A_Chase
 			Loop
 		Pain:
-			SP43 A 10 Bright
+			SPC8 A 10
 			Goto See
 		Missile:
-			SP43 A 4 Bright A_MonsterProjectile(37)
+			SPC8 BCDE 4 Bright
+			SPC8 BCDE 4 Bright A_MonsterProjectile(37)
+			SPC8 BCDE 4 Bright
 			Goto See
 		Death:
-			SP43 C 10 A_Fall
-			SP43 C -1
+			SPC8 F 10 A_Fall
+			SPC8 F -1
 			Stop
 	}
 }
@@ -1164,7 +1188,7 @@ thing 337 "Barbat.OS CPU Core"
 				A_SpawnObject(339)
 				A_SpawnObject(339)
 			}
-			CORE E 100 A_PlaySound("BOSDTH", 1)
+			CORE E 175 A_PlaySound("BOSDTH", 1)
 			CORE E 10 A_KeenDie
 			CORE E -1
 			Stop

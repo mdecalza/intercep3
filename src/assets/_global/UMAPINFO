@@ -292,31 +292,29 @@ map MAP24
 map MAP25
 {
 	levelname = "Neptune's Castle"
-	author = "Bendza M."
+	author = "Bendza M. and Moustachio"
 	label = "E2M5"
 	levelpic = "CWILV25"
 	skytexture = "SKY-B06"
 	music = "D_E2M5"  // MIDI: "Angel" by Razzmatazz! (remix of Rammstein - "Engel" from Sehnsucht) [bespoke]
 	partime = 0
 
-	intertext = "As BARBAT.OS powers up his machine,",
+	intertext = "BARBAT.OS knew you would try to",
+		"drown it, and it lead you right into",
+		"a trap. As BARBAT.OS teleports away,",
 		"the windows to the sea floor shatter,",
-		"sealing BARBAT.OS' fate...",
-		"and your own.",
+		"sealing the fate of all humanity",
+		"as well as your own...",
 		"",
-		"Suddenly, you awake in a small cell.",
-		"You try the door, but it won't budge.",
+		"Suddenly, you hear a familiar voice",
+		"speaking in a black tongue. A light",
+		"envelopes you... and you awake in",
+		"a small cell.",
 		"",
-		"BARBAT.OS' machine must have sent you",
+		"That force must have sent you",
 		"to some far off place. The building",
-		"you're in appears ancient, yet it",
-		"seems freshly built...",
-		"",
-		"Dust falls from the ceiling as the",
-		"ground shakes. Outside, you hear",
-		"pandemonium. Seems demons came with.",
-		"",
-		"Time to get the hell out of here."
+		"you're in looks like an ancient",
+		"jail, yet it seems freshly built..."
 	interbackdrop = "ALLBLAKF"
 	intermusic = "D_TEXT02"
 
@@ -524,8 +522,7 @@ map MAP41
 	music = "D_E4M1"  // MIDI: "Too Many Spaghetti" by FlamingoGazzoline
 	partime = 0
 
-	intertext =
-		"Warm sand sifts beneath your feet",
+	intertext = "Warm sand sifts beneath your feet",
 		"as you retrace your steps, trying to",
 		"recall the path to The Realm of Souls.",
 		"",
@@ -679,8 +676,7 @@ map MAP55
 	music = "D_E5M5_0"  // MIDI: "Interceptor" by Razzmatazz!
 	partime = 0
 
-	intertext =
-		"Your worst foe stands living before",
+	intertext = "Your worst foe stands living before",
 		"you: Baphomet, in the flesh.",
 		"",
 		"As you open your mouth to speak,",
@@ -714,8 +710,7 @@ map MAP56
 	music = "D_E5M6"  // MIDI: "The Pyramid" by Thyrbse (origin: Hell Revealed 2 MAP28)
 	partime = 2435
 
-	intertext =
-		"Having barely escaped the demons'",
+	intertext = "Having barely escaped the demons'",
 		"stronghold alive, you find",
 		"a decimated fortress,",
 		"floating in the void.",
