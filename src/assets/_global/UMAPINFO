@@ -1,14 +1,17 @@
-// NON-CAMPAIGN LEVELS (IDCLEV ONLY)
+// HIDDEN POST-CREDITS LEVEL
 
 map MAP01
 {
-	levelname = "The Museum"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
+	levelname = "The Museum"
 	author = "Moustachio"
-	label = "Bonus"
+	label = "Hidden"
 	levelpic = "CWILV00"
 	skytexture = "SKYM1"
-	music = "D_RUNNIN"
+	music = "D_RUNNIN"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
 	partime = 0
+
+	endgame = true
+	endcast = true
 
 	next = "MAP11"
 }
@@ -17,13 +20,13 @@ map MAP01
 
 map MAP11
 {
-	levelname = "Station to Station"
+	levelname = "Hovercab Station"
 	author = "Moustachio"
 	label = "E1M1"
 	levelpic = "CWILV11"
 	skytexture = "CITYSKY1"
-	music = "D_E1M1"  // MIDI: "Diaphragm" by AD_79
-	partime = 95
+	music = "D_E1M1"  // MIDI: "Do It Again (feat. Dwars)" by MegaSphere & Dwars
+	partime = 0
 
 	intertext = "There's a mysterious infection",
 		"spreading through the city, and it's",
@@ -36,12 +39,7 @@ map MAP11
 		"going to have to go to the source.",
 		"Time to follow their accursed trail",
 		"and plug their entry portal."
-	intertextsecret = "You've found yourself at",
-		"street level. Looks like Hell's forces",
-		"are protecting something.",
-		"",
-		"And you've got the jump on them.",
-		"This may just be your lucky day."
+
 	interbackdrop = "TEXTPIC1"
 	intermusic = "D_TEXT01"
 
@@ -49,17 +47,40 @@ map MAP11
 	episode = "M_EPI1", "The Far Future", "f"
 
 	next = "MAP12"
-	nextsecret = "MAP16"
 }
 
 map MAP12
 {
-	levelname = "Corporate Hell II"
-	author = "sincity2100"
+	levelname = "Station to Station"
+	author = "Moustachio"
 	label = "E1M2"
 	levelpic = "CWILV12"
 	skytexture = "CITYSKY1"
-	music = "D_E1M2"  // MIDI: "TeNaciTy" by Jimmy (origin: TNT II: Devilution)
+	music = "D_E1M2"  // MIDI: "Diaphragm" by AD_79
+	partime = 95
+
+	intertextsecret = "You've found yourself at",
+		"street level. Looks like Hell's forces",
+		"are protecting something.",
+		"Something BIG...",
+		"",
+		"And you've got the jump on them.",
+		"Looks like today's your lucky day."
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT01"
+
+	next = "MAP13"
+	nextsecret = "MAP16"
+}
+
+map MAP13
+{
+	levelname = "Corporate Hell II"
+	author = "sincity2100"
+	label = "E1M3"
+	levelpic = "CWILV13"
+	skytexture = "CITYSKY1"
+	music = "D_E1M3"  // MIDI: "TeNaciTy" by Jimmy (origin: TNT II: Devilution)
 	partime = 0
 
 	intertext = "Seems like the demonic forces",
@@ -80,19 +101,6 @@ map MAP12
 		"bottom of this."
 	interbackdrop = "ALLBLAKF"
 	intermusic = "D_TEXT02"
-
-	next = "MAP13"
-}
-
-map MAP13
-{
-	levelname = "Die Garrison"
-	author = "Yisue"
-	label = "E1M3"
-	levelpic = "CWILV13"
-	skytexture = "CITYSKY1"
-	music = "D_E1M3"  // MIDI: "Bloody Skies" by Maxime Tondreau
-	partime = 0
 
 	next = "MAP14"
 }
@@ -182,31 +190,17 @@ map MAP16
 	skytexture = "CITYSKY1"
 	music = "D_E1M6"  // MIDI: "Phantom Horizon" by Razzmatazz!
 
-	intertext = "There's a mysterious infection",
-		"spreading through the city, and it's",
-		"turning everyone into the same fiends",
-		"you fought ages ago.",
-		"",
-		"You thought you had wiped them out...",
-		"",
-		"If you want to stop a flood, you\'re",
-		"going to have to go to the source.",
-		"Time to follow their accursed trail",
-		"and plug their entry portal."
-	interbackdrop = "TEXTPIC1"
-	intermusic = "D_TEXT01"
-
-	next = "MAP12"
+	next = "MAP13"
 }
 
 map MAP17
 {
-	levelname = "Neo-Feudal"
-	author = "Jark"
+	levelname = "Die Garrison"
+	author = "Yisue"
 	label = "E1M7"
 	levelpic = "CWILV17"
-	skytexture = "SKY-ST01"
-	music = "JRKMID01"
+	skytexture = "CITYSKY1"
+	music = "D_E1M7"  // MIDI: "Bloody Skies" by Maxime Tondreau
 	partime = 0
 
 	intertext = "Scouring every building for info...",
@@ -787,8 +781,7 @@ map MAP63
 	intertext = "Thank you for playing the beta of Interception III!",
 		"Come back Dec. 21 for more levels, and a real ending!"
 
-	endgame = true
-	endcast = true
+	next = "MAP68"
 }
 
 map MAP67
@@ -801,4 +794,25 @@ map MAP67
 	music = "D_E6M7"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
 
 	next = "MAP63"
+}
+
+// CREDITS MAP + SUPER SECRET LEVEL
+
+map MAP68
+{
+	levelname = "Neo-Feudal"
+	author = "Jark"
+	label = "Credits"
+	levelpic = "CWILV68"
+	skytexture = "SKY-ST01"
+	music = "JRKMID01"
+	partime = 0
+
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT01"
+
+	endgame = true
+	endcast = true
+
+	nextsecret = "MAP01"
 }
