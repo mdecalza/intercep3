@@ -91,8 +91,8 @@ Other files required    : None
 * Play Information *
 
 Game                    : Doom 2
-Map #                   : MAP01, MAP02, MAP11-MAP17, MAP21-MAP25, MAP31-MAP36
-                          MAP41-MAP43, MAP45, MAP51-MAP56, MAP61-MAP63, MAP67
+Map #                   : MAP01, MAP11-MAP17, MAP21-MAP25, MAP31-MAP36
+                          MAP41-MAP43, MAP45, MAP51-MAP56, MAP61-MAP67
 Single Player           : Designed for
 Cooperative 2-4 Player  : Designed for
 Deathmatch 2-4 Player   : No

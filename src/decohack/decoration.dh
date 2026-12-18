@@ -823,7 +823,7 @@ thing 189 "Street lamp"
 	States
 	{
 		Spawn:
-			SP38 A -1
+			SP38 A -1 Bright
 			Stop
 	}
 }
@@ -843,7 +843,7 @@ thing 190 "Hanging lamp"
 	States
 	{
 		Spawn:
-			SP39 A -1
+			SP39 A -1 Bright
 			Stop
 	}
 }
