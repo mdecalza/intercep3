@@ -85,11 +85,11 @@ thing 151 "Incendiary shotgun fireball"
 				A_RadiusDamage(76, 56)
 				A_AddFlags(TRANSLUCENT)
 			}
-			SP20 D 2 Bright
+			SP20 D 2 Bright A_SpawnObject(329)
 			SP20 E 3 Bright A_RadiusDamage(68, 56)
-			SP20 F 2 Bright
+			SP20 F 2 Bright A_SpawnObject(327)
 			SP20 G 3 Bright A_RadiusDamage(60, 56)
-			SP20 H 2 Bright
+			SP20 H 2 Bright A_SpawnObject(329)
 			Stop
 		Death:
 			BAL1 C 8 Bright {
