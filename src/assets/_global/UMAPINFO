@@ -20,7 +20,7 @@ map MAP01
 
 map MAP11
 {
-	levelname = "Central Business District"
+	levelname = "Shopping District"
 	author = "Moustachio"
 	label = "E1M1"
 	levelpic = "CWILV11"
