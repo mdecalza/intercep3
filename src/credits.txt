@@ -16,29 +16,29 @@ STORY TEXT 2    Story Theme from Interception by ForceTheDemo
 
 -= LEVELS =-
 
-E1M1: STATION TO STATION by Moustachio
+E1M1: CENTRAL BUSINESS DISTRICT by Moustachio
  Music: "Diaphragm" by AD_79 (origin: AD_79 released MIDIs)
+
+ Geometry: Moustachio
+ Combat: Moustachio
+ Detail: Moustachio
+ Testing: Moustachio
+
+E1M2: STATION TO STATION by Moustachio
+ Music: "Do It Again ft. Dwars" by Peter Lawrence (MegaSphere) & Dwars (Origin: Not Even Remotely Fair)
 
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
  Testing: Moustachio, DFF, valkiriforce, General Rainbow Bacon
 
-E1M2: CORPORATE HELL II by sincity2100
+E1M3: CORPORATE HELL II by sincity2100
  Music: "TeNaciTy" by Jimmy
 
  Geometry: sincity2100
  Combat: sincity2100
  Detail: sincity2100
  Testing: sincity2100, Moustachio
-
-E1M3: DIE GARRISON by Yisue
- Music: "Bloody Skies" by Maxime Tondreau
-
- Geometry: Yisue
- Combat: Yisue
- Detail: Yisue
- Testing: Yisue, Moustachio
 
 E1M4: CONTAINMENT FAILURE by Lina and AlexEightch
  Music: "Curse of The Avenger" by Varis Alpha
@@ -64,25 +64,13 @@ E1M6: ARCH-DISTRICT by rafael_farofa
  Detail: rafael_farofa
  Testing: rafael_farofa, Moustachio
 
-E1M7: NEO-FEUDAL by Jark
- Music: "In the Walls" by Saige <3
-        "Mech" by Psyrus_
-        "What is Love?" by Haddaway, Sequencer unknown, Edited by Jark
-        "Halfway" by Dial-up for Murder
-        "bluenipple" by Fookerton
-        "Subterranean Homesick Alien" by Radiohead, sequencer unknown
-        "You're Winner" by Lippeth
-        "SNES Jurassic Park Elevator Music" by Jon Dunn, sequenced by Sam Wolff, Edited by Jark
-        "jazzy2" by Fookerton
-        "Arthropod Machine" by Immorpher
-        "Easel" by Jimmy (origin: SIGIL)
-        "Brutal Schism" by Jimmy (origin: Eviternity)
-        "Pathogen" by Jimmy (origin: Jenesis)
+E1M7: DIE GARRISON by Yisue
+ Music: "Bloody Skies" by Maxime Tondreau
 
- Geometry: Jark
- Combat: Jark
- Detail: Jark
- Testing: Jark, Moustachio
+ Geometry: Yisue
+ Combat: Yisue
+ Detail: Yisue
+ Testing: Yisue, Moustachio
 
 E2M1: FORCE MAJEURE by germicelli
  Music: * "cardsoundcard" by germicelli
@@ -276,15 +264,24 @@ E6M3: MOONQUAKE by Salmon
  Detail: Salmon
  Testing: Salmon, Moustachio
 
-E6M4: Unfinished, untitled map by Beubeu
+E6M4: Unfinished, untitled map by Beubeu and AlexEightch
  Music: "In the Walls" by Saige <3
 
- Geometry: Beubeu
- Combat: Beubeu
- Detail: Beubeu
- Testing: Beubeu
+ Geometry: Beubeu, AlexEightch
+ Combat: AlexEightch, Beubeu
+ Detail: AlexEightch, Beubeu
+ Testing: AlexEightch, Beubeu
 
-E6M7: THE PLUTONIUM IS GONE! by Bendža M.
+E6M5: INTERCEPTION III (a.k.a. THE FINAL DESCENT)
+ Music: "Echoes in the Afterglow" by Razzmatazz! (level)
+        "Interceptor" by Razzmatazz! (boss fight)
+
+ Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
+ Combat: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
+ Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
+ Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
+
+E6M6: THE PLUTONIUM IS GONE! by Bendža M.
  Music: "Liquid Luck" by Jimmy (origin: BTSX)
 
  Geometry: Bendža M.
@@ -292,7 +289,27 @@ E6M7: THE PLUTONIUM IS GONE! by Bendža M.
  Detail: Bendža M.
  Testing: Bendža M., Moustachio
 
-BONUS LEVEL: THE MUSEUM by Moustachio
+CREDITS MAP: NEO-FEUDAL by Jark
+ Music: "In the Walls" by Saige <3
+        "Mech" by Psyrus_
+        "What is Love?" by Haddaway, Sequencer unknown, Edited by Jark
+        "Halfway" by Dial-up for Murder
+        "bluenipple" by Fookerton
+        "Subterranean Homesick Alien" by Radiohead, sequencer unknown
+        "You're Winner" by Lippeth
+        "SNES Jurassic Park Elevator Music" by Jon Dunn, sequenced by Sam Wolff, Edited by Jark
+        "jazzy2" by Fookerton
+        "Arthropod Machine" by Immorpher
+        "Easel" by Jimmy (origin: SIGIL)
+        "Brutal Schism" by Jimmy (origin: Eviternity)
+        "Pathogen" by Jimmy (origin: Jenesis)
+
+ Geometry: Jark
+ Combat: Jark
+ Detail: Jark
+ Testing: Jark, Moustachio
+
+HIDDEN MAP: THE MUSEUM by Moustachio
  Music: "Casserole" by LewkForce (origin: Interception II MAP20)
 
  Geometry: Moustachio

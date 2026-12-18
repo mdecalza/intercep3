@@ -20,12 +20,12 @@ map MAP01
 
 map MAP11
 {
-	levelname = "Hovercab Station"
+	levelname = "Central Business District"
 	author = "Moustachio"
 	label = "E1M1"
 	levelpic = "CWILV11"
 	skytexture = "CITYSKY1"
-	music = "D_E1M1"  // MIDI: "Do It Again (feat. Dwars)" by MegaSphere & Dwars
+	music = "D_E1M1"  // MIDI: "Diaphragm" by AD_79
 	partime = 0
 
 	intertext = "There's a mysterious infection",
@@ -38,7 +38,7 @@ map MAP11
 		"If you want to stop a flood, you\'re",
 		"going to have to go to the source.",
 		"Time to follow their accursed trail",
-		"and plug their entry portal."
+		"and plug their entry."
 
 	interbackdrop = "TEXTPIC1"
 	intermusic = "D_TEXT01"
@@ -56,7 +56,7 @@ map MAP12
 	label = "E1M2"
 	levelpic = "CWILV12"
 	skytexture = "CITYSKY1"
-	music = "D_E1M2"  // MIDI: "Diaphragm" by AD_79
+	music = "D_E1M2"  // MIDI: "Do It Again ft. Dwars" by Peter Lawrence (MegaSphere) & Dwars (Origin: Not Even Remotely Fair)
 	partime = 95
 
 	intertextsecret = "You've found yourself at",
@@ -765,7 +765,7 @@ map MAP62
 	partime = 0
 
 	next = "MAP63"
-	nextsecret = "MAP67"
+	nextsecret = "MAP66"
 }
 
 map MAP63
@@ -781,29 +781,29 @@ map MAP63
 	intertext = "Thank you for playing the beta of Interception III!",
 		"Come back Dec. 21 for more levels, and a real ending!"
 
-	next = "MAP68"
+	next = "MAP67"
 }
 
-map MAP67
+map MAP66
 {
 	levelname = "The Plutonium Is Gone!"
 	author = "Bendza M."
-	label = "E6M7"
-	levelpic = "CWILV67"
+	label = "E6M6"
+	levelpic = "CWILV66"
 	skytexture = "SKY4"
-	music = "D_E6M7"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
+	music = "D_E6M6"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
 
 	next = "MAP63"
 }
 
 // CREDITS MAP + SUPER SECRET LEVEL
 
-map MAP68
+map MAP67
 {
 	levelname = "Neo-Feudal"
 	author = "Jark"
 	label = "Credits"
-	levelpic = "CWILV68"
+	levelpic = "CWILV67"
 	skytexture = "SKY-ST01"
 	music = "JRKMID01"
 	partime = 0
