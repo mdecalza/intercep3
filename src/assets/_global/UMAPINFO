@@ -1,13 +1,45 @@
-// HIDDEN POST-CREDITS LEVEL
+// CREDITS MAP + HIDDEN MAP
 
 map MAP01
+{
+	levelname = "Neo-Feudal"
+	author = "Jark"
+	label = "Credits"
+	levelpic = "CWILV01"
+	skytexture = "SKY-ST01"
+	music = "JRKMID01"  // MIDI: "In the Walls" by Saige <3
+	                    //       "Mech" by Psyrus_
+	                    //       "What is Love?" by Haddaway, Sequencer unknown, Edited by Jark
+	                    //       "Halfway" by Dial-up for Murder
+	                    //       "bluenipple" by Fookerton
+	                    //       "Subterranean Homesick Alien" by Radiohead, sequencer unknown
+	                    //       "You're Winner" by Lippeth
+	                    //       "SNES Jurassic Park Elevator Music" by Jon Dunn, sequenced by Sam Wolff, Edited by Jark
+	                    //       "jazzy2" by Fookerton
+	                    //       "Arthropod Machine" by Immorpher
+	                    //       "Easel" by Jimmy (origin: SIGIL)
+	                    //       "Brutal Schism" by Jimmy (origin: Eviternity)
+	                    //       "Pathogen" by Jimmy (origin: Jenesis)
+	partime = 0
+
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT01"
+
+	endgame = true
+	endcast = true
+
+	next = "MAP01"
+	nextsecret = "MAP02"
+}
+
+map MAP02
 {
 	levelname = "The Museum"
 	author = "Moustachio"
 	label = "Hidden"
-	levelpic = "CWILV00"
+	levelpic = "CWILV02"
 	skytexture = "SKYM1"
-	music = "D_RUNNIN"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
+	music = "D_E0M2"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
 	partime = 0
 
 	endgame = true
@@ -556,6 +588,7 @@ map MAP43
 	partime = 2435
 
 	next = "MAP45"
+	nextsecret = "MAP45"
 }
 
 map MAP45
@@ -765,7 +798,6 @@ map MAP62
 	partime = 0
 
 	next = "MAP63"
-	nextsecret = "MAP66"
 }
 
 map MAP63
@@ -778,41 +810,60 @@ map MAP63
 	music = "D_E6M3"  // MIDI: "Main Code" by Korp
 	partime = 0
 
+	next = "MAP64"
+}
+
+map MAP64
+{
+	levelname = "Blowback"
+	author = "Beubeu and AlexEightch"
+	label = "E6M4"
+	levelpic = "CWILV64"
+	skytexture = "SKY4"
+	music = "D_E6M4"  // MIDI: "Where Am I" by Razzmatazz!
+	partime = 0
+
 	intertext = "Thank you for playing the beta of Interception III!",
 		"Come back Dec. 21 for more levels, and a real ending!"
 
-	next = "MAP67"
+	next = "MAP01"
+}
+
+map MAP65
+{
+	levelname = "The Final Descent"
+	author = "AlexEightch, Moustachio, Razzmatazz!, FlamingoGazzoline"
+	label = "E6M5"
+	levelpic = "CWILV65"
+	skytexture = "SKY4"
+	music = "D_E6M5"  // MIDI: "Echoes in the Afterglow" by Razzmatazz!
+	partime = 0
+
+	next = "MAP66"
+	nextsecret = "MAP67"
 }
 
 map MAP66
 {
-	levelname = "The Plutonium Is Gone!"
-	author = "Bendza M."
+	levelname = "Barbat.OS"
+	author = "Moustachio"
 	label = "E6M6"
 	levelpic = "CWILV66"
 	skytexture = "SKY4"
-	music = "D_E6M6"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
+	music = "D_E6M6"  // MIDI: "" by 
+	partime = 0
 
-	next = "MAP63"
+	next = "MAP01"
 }
-
-// CREDITS MAP + SUPER SECRET LEVEL
 
 map MAP67
 {
-	levelname = "Neo-Feudal"
-	author = "Jark"
-	label = "Credits"
+	levelname = "The Plutonium Is Gone!"
+	author = "Bendza M."
+	label = "E6M7"
 	levelpic = "CWILV67"
-	skytexture = "SKY-ST01"
-	music = "JRKMID01"
-	partime = 0
+	skytexture = "SKY4"
+	music = "D_E6M7"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
 
-	interbackdrop = "ALLBLAKF"
-	intermusic = "D_TEXT01"
-
-	endgame = true
-	endcast = true
-
-	nextsecret = "MAP01"
+	next = "MAP66"
 }
