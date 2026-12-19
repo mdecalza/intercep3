@@ -264,24 +264,31 @@ E6M3: MOONQUAKE by Salmon
  Detail: Salmon
  Testing: Salmon, Moustachio
 
-E6M4: Unfinished, untitled map by Beubeu and AlexEightch
- Music: "In the Walls" by Saige <3
+E6M4: BLOWBACK by Beubeu and AlexEightch
+ Music: "Where Am I" by Razzmatazz!
 
  Geometry: Beubeu, AlexEightch
  Combat: AlexEightch, Beubeu
  Detail: AlexEightch, Beubeu
  Testing: AlexEightch, Beubeu
 
-E6M5: INTERCEPTION III (a.k.a. THE FINAL DESCENT)
- Music: "Echoes in the Afterglow" by Razzmatazz! (level)
-        "Interceptor" by Razzmatazz! (boss fight)
+E6M5: THE FINAL DESCENT
+ Music: "Echoes in the Afterglow" by Razzmatazz!
 
  Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Combat: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
 
-E6M6: THE PLUTONIUM IS GONE! by Bendža M.
+E6M6: INTERCEPTION III (a.k.a. BARBAT.OS)
+ Music: "Interceptor" by Razzmatazz!
+
+ Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
+ Combat: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
+ Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
+ Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
+
+E6M7: THE PLUTONIUM IS GONE! by Bendža M.
  Music: "Liquid Luck" by Jimmy (origin: BTSX)
 
  Geometry: Bendža M.
@@ -1917,6 +1924,8 @@ Eviternity TITLEPIC and M_DOOM by Cage, permission obtained from project lead Dr
 Check out Eviternity, it's pretty solid: https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/eviternity
 
 Jenesis TITLEPIC and sequel M_DOOM, permission obtained from Jimmy
+
+SWxMETS textures by Moustachio, based on existing patches from MISCTEX.wad.
 
 
 -= GRAPHICS =-
