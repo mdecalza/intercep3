@@ -277,7 +277,7 @@ thing 312 "Baphomet 25%"
 	ednum 6056
 
 	health 21021
-	radius 64
+	radius 48
 	height 128
 	speed 0
 	painchance 0
@@ -330,7 +330,7 @@ thing 312 "Baphomet 25%"
 thing 313 "Baphomet 50%"
 {
 	health 21021
-	radius 64
+	radius 48
 	height 192
 	speed 0
 	painchance 0
@@ -374,7 +374,7 @@ thing 313 "Baphomet 50%"
 thing 314 "Baphomet 75%"
 {
 	health 21021
-	radius 64
+	radius 48
 	height 192
 	speed 0
 	painchance 0
@@ -428,7 +428,7 @@ thing 314 "Baphomet 75%"
 thing 207 "Baphomet 100%"
 {
 	health 21021
-	radius 64
+	radius 48
 	height 192
 	speed 0
 	painchance 256
