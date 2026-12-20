@@ -2338,3 +2338,21 @@ thing 332 "Satellite dish"
 			Stop
 	}
 }
+
+thing 346 "Player Statue"
+{
+	//$category Decoration/Urban
+	ednum 6134
+
+	radius 64
+	height 128
+
+	+SOLID
+
+	States
+	{
+		Spawn:
+			SPAE A -1
+			Stop
+	}
+}

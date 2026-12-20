@@ -659,9 +659,8 @@ map MAP43
 		"It must have become all aware of",
 		"its all too hellish origin.",
 		"",
-		"Somewhere deep in The Realm of Souls",
-		"may lay a passage back to your time.",
-		"No time to waste."
+		"No time to waste. Destroy Barbatos",
+		"and enter the Realm of Souls!"
 	intertextsecret = ""
 	interbackdrop = "ALLBLAKF"
 	intermusic = "D_TEXT01"
@@ -677,7 +676,7 @@ map MAP45
 	label = "E4M5"
 	levelpic = "CWILV45"
 	skytexture = "ALLBLACK"
-	music = "D_E4M5"
+	music = "D_E4M5_0"
 
 	bossaction = Deh_Actor_205, 15394, 4
 
@@ -686,7 +685,9 @@ map MAP45
 		"",
 		"Though the mere thought of your",
 		"returning here sickens you, it may be",
-		"your only way back home.",
+		"your only way back home, for",
+		"somewhere deep in The Realm of Souls",
+		"may lie a passage back to your time.",
 		"",
 		"As you step through the void, you",
 		"relinquish your arsenal once more.",
@@ -792,7 +793,7 @@ map MAP55
 	label = "E5M5"
 	levelpic = "CWILV55"
 	skytexture = "SKY6"
-	music = "D_E5M5_0"  // MIDI: "Interceptor" by Razzmatazz!
+	music = "D_E5M5_0"  // MIDI: "Lost Voyage" by Razzmatazz!
 	partime = 0
 
 	intertext = "Your worst foe stands living before",
@@ -930,7 +931,7 @@ map MAP64
 	interbackdrop = "ALLBLAKF"
 	intermusic = "D_TEXT02"
 
-	next = "MAP01"
+	next = "MAP65"
 }
 
 map MAP65
@@ -972,24 +973,22 @@ map MAP66
 	music = "D_E6M6"  // MIDI: "Interceptor" by Razzmatazz!
 	partime = 0
 
-	intertext = "End of the line.",
-		"As Barbat.OS' last copy is",
-		"finally destroyed, you turn to",
-		"Baphomet.",
+	intertext = "End of the line. As you stand",
+		"over the smoldering last copy of",
+		"your enemy, Baphomet turns to you.",
 		"",
-		"\"One day, we will settle our",
-		"rivalry. Until we meet again, mortal.\"",
+		"\"Until we meet again, mortal.\"",
 		"With a devilish chuckle, Baphomet",
-		"disappears once again into the void.",
+		"once again disappears into the void.",
 		"",
-		"Suddenly, your helmet's radio comes",
-		"online: \"We're detecting a faint",
-		"signal out there. Do you copy?\"",
-		"Those bastards at the UAC actually managed",
-		"to protect a human colony. Grinning to",
+		"Suddenly, you hear chatter from your",
+		"helmet's radio: \"We're detecting a",
+		"signal out there. Anyone copy?\"",
+		"Those UAC bastards actually managed",
+		"to save some folks. Grinning to",
 		"yourself, you reply, \"Yeah, I copy.\"",
 		"",
-		"Time to go home and clean this mess up."
+		"You take a deep sigh. Time to go home."
 	interbackdrop = "ALLBLAKF"
 	intermusic = "D_TEXT02"
 
