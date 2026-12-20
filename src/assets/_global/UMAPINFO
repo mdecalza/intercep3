@@ -22,6 +22,24 @@ map MAP01
 	                    //       "Pathogen" by Jimmy (origin: Jenesis)
 	partime = 0
 
+	intertext = "You've reached the end of the wad!",
+		"We hope that all of our years of",
+		"hard work has brought you hours of",
+		"joy. From the very bottom of",
+		"our hearts,",
+		"",
+		"Thank you for playing Interception III!",
+		"",
+		"-The Interceptors"
+	intertextsecret = "Wait a second, this was supposed",
+		"to be the end! Looks like the city's",
+		"made an exhibition of your adventures",
+		"to honor your heroism.",
+		"",
+		"As you wander the halls,",
+		"you can't help but feel that",
+		"these exhibits seem just a tad",
+		"too realistic..."
 	interbackdrop = "ALLBLAKF"
 	intermusic = "D_TEXT01"
 
@@ -41,6 +59,15 @@ map MAP02
 	skytexture = "SKYM1"
 	music = "D_E0M2"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
 	partime = 0
+
+	intertext = "As you escape the museum,",
+		"you notice a striking feeling",
+		"of deja-vu. It's as if you've",
+		"stumbled back into that",
+		"nightmare once again.",
+		"",
+		"Ready to do it all over again,",
+		"hero?"
 
 	endgame = true
 	endcast = true
@@ -270,6 +297,18 @@ map MAP21
 	music = "D_E2M1"  // MIDI: "cardsoundcard" by germicelli (bespoke)
 	partime = 0
 
+	intertext = "You cautiously tread the damp",
+		"halls, searching tirelessly",
+		"for any clue as to where the",
+		"central processing center could be.",
+		"",
+		"If you can get into the",
+		"teleportation research lab,",
+		"you may be able to uncover",
+		"a path directly to it.",
+		"",
+		"Time to lock and load."
+
 	episode = "M_EPI2", "Sea Lab 2121", "s"
 
 	next = "MAP22"
@@ -284,6 +323,14 @@ map MAP22
 	skytexture = "SKY-B06"
 	music = "D_E2M2"  // MIDI: "Statics" by AlexEightch (bespoke)
 	partime = 0
+
+	intertextsecret = "Seems that you've discovered",
+		"a hidden communications relay",
+		"being used by Barbat.OS. If you",
+		"can find a way up to the surface,",
+		"you may be able to destroy the",
+		"satellite dishes connecting",
+		"Barbat.OS to the rest of the UAC."
 
 	next = "MAP23"
 	nextsecret = "MAP26"
@@ -311,6 +358,19 @@ map MAP24
 	skytexture = "SKY-B06"
 	music = "D_E2M4"  // MIDI: "InBrain" by FlamingoGazzoline
 	partime = 0
+
+	intertext = "As you descend into the deepest levels",
+		"of the sealab, the air becomes still.",
+		"Too still...",
+		"",
+		"Ready to make your ultimate sacrifice,",
+		"you hop out of the elevator to a not-so-",
+		"pleasant surprise. Good thing you brought",
+		"the party supplies.",
+		"",
+		"Find Barbat.OS's central processing center",
+		"and flood it before any more innocent",
+		"civilians are infected with this plague."
 
 	next = "MAP25"
 }
@@ -440,18 +500,18 @@ map MAP34
 		"",
 		"Judging from the ruins left in the",
 		"wake of their destruction, it seems",
-		"that BARBAT.OS has somehow sent you",
+		"that you were somehow sent",
 		"to the distant past.",
 		"",
 		"As you lament the impossibility of",
 		"returning to your time, you realize",
 		"where the demons must be heading:",
 		"",
-		"The underground necropolis. The one",
-		"housing the portal to The Realm of",
-		"Souls, a realm beyond time...",
+		"The underground necropolis, housing",
+		"the portal to The Realm of Souls,",
+		"a realm beyond space... and time.",
 		"",
-		"There is hope for the future yet."
+		"There is hope for your future yet."
 	intertextsecret = "The air around you grows cold",
 		"as you scale the immense mountains.",
 		"At the summit, you discover",
@@ -518,20 +578,21 @@ map MAP36
 	music = "D_E3M6"  // MIDI: "Mystics and Machines" by XenoNemesis (bespoke)
 	partime = 0
 
-	intertext = "The ruins around you confirm your",
-		"worst fear. It seems that BARBAT.OS",
-		"has somehow transported you",
-		"to the distant past.",
+	intertext = "It seems that you were",
+		"somehow transported to the",
+		"distant past. But how can",
+		"that be possible? And what",
+		"on Earth saved you?",
 		"",
 		"As you lament the impossibility of",
 		"returning to your time, you realize",
 		"where the demons must be heading:",
 		"",
-		"The underground necropolis. The one",
-		"housing the portal to The Realm of",
-		"Souls, a realm beyond time...",
+		"The underground necropolis, housing",
+		"the portal to The Realm of Souls,",
+		"a realm beyond space... and time.",
 		"",
-		"There is hope for the future yet."
+		"There is hope for your future yet."
 
 	next = "MAP35"
 }
@@ -587,6 +648,24 @@ map MAP43
 	music = "D_E4M3"  // MIDI: "Variations on a Sleep Paralysis Demon" by Stuart Rynn (stewboy) [bespoke]
 	partime = 2435
 
+	intertext = "You can't believe your eyes, but,",
+		"sure enough, you face the very",
+		"same visage you destroyed many",
+		"years ago. The original Barbatos.",
+		"",
+		"The UAC's must have recovered the",
+		"scraps and used it to design their",
+		"AI agent. No wonder it went rogue.",
+		"It must have become all aware of",
+		"its all too hellish origin.",
+		"",
+		"Somewhere deep in The Realm of Souls",
+		"may lay a passage back to your time.",
+		"No time to waste."
+	intertextsecret = ""
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT01"
+
 	next = "MAP45"
 	nextsecret = "MAP45"
 }
@@ -632,6 +711,19 @@ map MAP51
 	skytexture = "SKY6"
 	music = "D_E5M1"  // MIDI: "Drunken Jesus" by James Paddock (Jimmy)
 	partime = 0
+
+	intertext = "You feel the voices of lost",
+		"souls entering your mind. One",
+		"voice in particular stands above",
+		"the rest:",
+		"",
+		"\"I have what you seek mortal.\"",
+		"",
+		"It seems to be guiding you,",
+		"but to what end? Reminding",
+		"yourself that this is your",
+		"last chance to save Earth,",
+		"you dive deeper into the void."
 
 	episode = "M_EPI5", "The Realm of Souls", "r"
 
@@ -781,6 +873,8 @@ map MAP61
 		"mainframe to Enceladus, a moon",
 		"of Saturn, where you arrive in",
 		"search of his lair."
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT02"
 
 	episode = "M_EPI6", "Enceladus", "e"
 
@@ -823,8 +917,18 @@ map MAP64
 	music = "D_E6M4"  // MIDI: "Where Am I" by Razzmatazz!
 	partime = 0
 
-	intertext = "Thank you for playing the beta of Interception III!",
-		"Come back Dec. 21 for more levels, and a real ending!"
+	intertext = "You've managed to jam any communication",
+		"between Enceladus and the outside world,",
+		"at least for the time being.",
+		"",
+		"Having no where left to run,",
+		"there's no telling what this menace",
+		"has up it's sleeve. You prepare",
+		"for anything as you arrive at",
+		"Barbat.OS' lair. Get ready, hero.",
+		"You've got one more tough fight ahead."
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT02"
 
 	next = "MAP01"
 }
@@ -839,6 +943,19 @@ map MAP65
 	music = "D_E6M5"  // MIDI: "Echoes in the Afterglow" by Razzmatazz!
 	partime = 0
 
+	intertextsecret = "Almost there. You just want",
+		"to make absolutely sure",
+		"that Barbat.OS has no backup",
+		"power left. You head to the",
+		"Enceladus Plutonium Plant",
+		"only to discover that the",
+		"plutonium is gone!",
+		"",
+		"Better clean this up before",
+		"taking on the big bad."
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT02"
+
 	bossaction = Deh_Actor_205, 15394, 6661
 
 	next = "MAP66"
@@ -852,8 +969,29 @@ map MAP66
 	label = "E6M6"
 	levelpic = "CWILV66"
 	skytexture = "SKY4"
-	music = "D_E6M6"  // MIDI: "" by 
+	music = "D_E6M6"  // MIDI: "Interceptor" by Razzmatazz!
 	partime = 0
+
+	intertext = "End of the line.",
+		"As Barbat.OS' last copy is",
+		"finally destroyed, you turn to",
+		"Baphomet.",
+		"",
+		"\"One day, we will settle our",
+		"rivalry. Until we meet again, mortal.\"",
+		"With a devilish chuckle, Baphomet",
+		"disappears once again into the void.",
+		"",
+		"Suddenly, your helmet's radio comes",
+		"online: \"We're detecting a faint",
+		"signal out there. Do you copy?\"",
+		"Those bastards at the UAC actually managed",
+		"to protect a human colony. Grinning to",
+		"yourself, you reply, \"Yeah, I copy.\"",
+		"",
+		"Time to go home and clean this mess up."
+	interbackdrop = "ALLBLAKF"
+	intermusic = "D_TEXT02"
 
 	next = "MAP01"
 }
