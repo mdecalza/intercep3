@@ -2344,7 +2344,7 @@ thing 346 "Player Statue"
 	//$category Decoration/Urban
 	ednum 6134
 
-	radius 64
+	radius 32
 	height 128
 
 	+SOLID
