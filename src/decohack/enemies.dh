@@ -399,6 +399,7 @@ thing 314 "Baphomet 75%"
 			Loop
 		Pain:
 			BAPH N 6 A_Pain
+			Goto See
 		See:
 			BAPH M 35 {
 				A_FaceTarget
