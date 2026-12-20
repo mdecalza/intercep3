@@ -839,6 +839,8 @@ map MAP65
 	music = "D_E6M5"  // MIDI: "Echoes in the Afterglow" by Razzmatazz!
 	partime = 0
 
+	bossaction = Deh_Actor_205, 15394, 6661
+
 	next = "MAP66"
 	nextsecret = "MAP67"
 }
