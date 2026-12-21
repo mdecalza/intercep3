@@ -282,7 +282,7 @@ E6M4: BLOWBACK by Beubeu and AlexEightch
  Detail: AlexEightch, Beubeu
  Testing: AlexEightch, Beubeu
 
-E6M5: THE FINAL DESCENT
+E6M5: THE FINAL DESCENT by AlexEightch, Moustachio, FlamingoGazzoline, and Razzmatazz!
  Music: "Echoes in the Afterglow" by Razzmatazz!
 
  Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
@@ -290,7 +290,7 @@ E6M5: THE FINAL DESCENT
  Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
 
-E6M6: INTERCEPTION III (a.k.a. BARBAT.OS)
+E6M6: INTERCEPTION III by Moustachio
  Music: "Interceptor" by Razzmatazz!
 
  Geometry: Moustachio
@@ -434,12 +434,12 @@ GLIDING IMP
 SNAKE IMP
  DECOHack: Moustachio
  Sounds: id Software
- Sprites: Id Software, Raven Software
+ Sprites: id Software, Raven Software
  Sprite Edit: Cyb, Vader, ItsNatureToDie
 
 GUARDIAN DRONE
  DECOHack: Moustachio
- Sounds:
+ Sounds: id Software
  Sprites: Amuscaria, id Software, Raven Software
 
 
@@ -457,7 +457,7 @@ BAPHOMET
 
 BARBAT.OS
  DECOHack: Moustachio
- Sounds: Moustachio, id Software
+ Sounds: id Software
  Sprites: Amuscaria, id Software, Raven Software
 
 
@@ -514,7 +514,7 @@ HELL DUKE FLAME
 
 GUARDIAN DRONE SHOT
  DECOHack: Moustachio
- Sounds: Moustachio, id Software
+ Sounds: id Software
  Sprites: Amuscaria, id Software, Raven Software
 
 
