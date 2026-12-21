@@ -953,10 +953,11 @@ map MAP66
 		"helmet's radio: \"We're detecting a",
 		"signal out there. Anyone copy?\"",
 		"Those UAC bastards actually managed",
-		"to save some folks. Grinning to",
-		"yourself, you reply, \"Yeah, I copy.\"",
+		"to save some folks. You grin to",
+		"yourself. \"Yeah, I copy.\"",
 		"",
-		"You take a deep sigh. Time to go home."
+		"Time to go home. Still, you can't help",
+		"but worry about Baphomet's laughter..."
 	interbackdrop = "STN7BLK"
 	intermusic = "D_TEXT04"
 

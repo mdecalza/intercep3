@@ -405,7 +405,7 @@ Quick switching code adapted from Rowdy Rudy II Dehacked code by Doomkid.
 INCENDIARY ZOMBIE
  DECOHack: Moustachio, Lina
  Sounds: id Software
- Sprites: Id Software, Eriance, 3D Realms
+ Sprites: id Software, Eriance, 3D Realms
  Sprite Edit: ItsNatureToDie, neoworm, Captain Toenail, Xim, Ghastly_dragon,
   scalliano
 
@@ -425,7 +425,7 @@ ROCKET ZOMBIE
 FORMER TANK
  DECOHack: Moustachio
  Sounds: Rogue Entertainment, id Software, Moustachio
- Sprites: Id Software, 3D Realms
+ Sprites: id Software, 3D Realms
  Sprite Edit: Enjay, Moustachio
 
 GLIDING IMP
@@ -444,6 +444,11 @@ GUARDIAN DRONE
  Sounds: id Software
  Sprites: Amuscaria, id Software, Raven Software
 
+BARBAT.OS TURRET
+ DECOHack: Moustachio
+ Sounds: id Software
+ Sprites: id Software
+
 
 -= BOSSES =-
 
@@ -459,8 +464,18 @@ BAPHOMET
 
 BARBAT.OS
  DECOHack: Moustachio
- Sounds: id Software
+ Sounds: Moustachio, id Software
  Sprites: Amuscaria, id Software, Raven Software
+
+BARBAT.OS POWER SUPPLY
+ DECOHack: Moustachio
+ Sounds: Moustachio, id Software
+ Sprites: Strife, Doom, Captain Toenail
+
+BARBAT.OS CPU CORE
+ DECOHack: Moustachio
+ Sounds: Moustachio, datasoundsample, id Software
+ Sprites: Doom, Doom64, Captain Toenail
 
 
 -= ALLIES =-
@@ -482,7 +497,7 @@ NITRO BARREL
 FLYING SKULL MINE
  DECOHack: Moustachio
  Sounds: id Software
- Sprites: 3D Realms, Id Software, Amuscaria
+ Sprites: 3D Realms, id Software, Amuscaria
  Sprite Edit: Gothic
 
 DEMONIC TURRET
@@ -548,7 +563,7 @@ FLOOR LAMP VARIATIONS
 
 HANGING LAMPS
  DECOHack: Moustachio
- Sprites: Id Software, Raven Software
+ Sprites: id Software, Raven Software
  Sprite Edit: Captain Red
 
 CONSTRUCTION LIGHTS
@@ -593,7 +608,7 @@ MARINE TORSO
 
 MARINE HELMET ON POLE
  DECOHack: Moustachio
- Sprites: Id Software
+ Sprites: id Software
  Sprite Edit: Captain Toenail
 
 STALAGMITES
@@ -644,7 +659,7 @@ CHANDELIER
 
 CHANDELIER 2
  DECOHack: Moustachio
- Sprites: Id Software, Raven Software
+ Sprites: id Software, Raven Software
  Sprite Edit: Captain Red
 
 HANGING SKULL LAMP
@@ -841,7 +856,7 @@ GLOWING MUSHROOMS
 
 CLAY POTS
  DECOHack: Moustachio
- Sprites: Hexen, Strife, Raven Software, Id Software, Rogue Entertainment.
+ Sprites: Hexen, Strife, Raven Software, id Software, Rogue Entertainment.
  Sprite Edit: Yuyu3
 
 ICY STALAGMITES
@@ -864,18 +879,22 @@ FIRE EXTINGUISHER
 DRINK GLASS
  DECOHack: Moustachio
  Sprites: 3D Realms
+ Sounds: Moustachio, datasoundsample
 
 SMALL BOTTLE
  DECOHack: Moustachio
  Sprites: 3D Realms
+ Sounds: Moustachio, datasoundsample
 
 LARGE BOTTLE
  DECOHack: Moustachio
  Sprites: 3D Realms
+ Sounds: Moustachio, datasoundsample
 
 LARGE BOTTLE 2
  DECOHack: Moustachio
  Sprites: 3D Realms
+ Sounds: Moustachio, datasoundsample
 
 PILL BOTTLE
  DECOHack: Moustachio
@@ -888,6 +907,7 @@ SMALL BAG
 COFFEE CUP
  DECOHack: Moustachio
  Sprites: 3D Realms
+ Sounds: Moustachio, datasoundsample
 
 DESK LAMP
  DECOHack: Moustachio
@@ -967,6 +987,10 @@ GREEN EMBER TRAIL
 ORANGE EMBER TRAIL
  DECOHack: Lina
  Sprites: Lina, Raven Software, Amuscaria (from Hell Forged)
+
+SHATTERING GLASS
+ DECOHack: Moustachio
+ Sprites: Raven Software, Tormentor667, DavidRaven
 
 Projectile particle DECOHack by Lina and Moustachio.
 
