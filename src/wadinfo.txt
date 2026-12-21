@@ -77,7 +77,7 @@ Additional Credits to   : Darman Macray for bespoke title, text, and
 ===========================================================================
 * What is included *
 
-New levels              : 39
+New levels              : 38
 Sounds                  : Yes
 Music                   : Yes
 Graphics                : Yes
@@ -91,7 +91,7 @@ Other files required    : None
 
 Game                    : Doom 2
 Map #                   : MAP01-MAP02, MAP11-MAP17, MAP21-MAP26, MAP31-MAP36
-                          MAP41-MAP45, MAP51-MAP56, MAP61-MAP67
+                          MAP41-MAP44, MAP51-MAP56, MAP61-MAP67
 Single Player           : Designed for
 Cooperative 2-4 Player  : Designed for
 Deathmatch 2-4 Player   : No

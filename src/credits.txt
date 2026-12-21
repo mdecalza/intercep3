@@ -196,14 +196,6 @@ E4M4: THE DEMONS' PORTAL by AlexEightch & Moustachio
  Detail: AlexEightch
  Testing: Moustachio, AlexEightch
 
-E4M5: LOST OUTPOST by Moustachio
- Music: "Mythical" by Bloo
-
- Geometry: Moustachio
- Combat: Moustachio
- Detail: Moustachio
- Testing: Moustachio
-
 E5M1: TEMPEST SEPULCHER by Blast98
  Music: "Drunken Jesus" by James Paddock (Jimmy)
 
