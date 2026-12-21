@@ -410,8 +410,7 @@ thing 314 "Baphomet 75%"
 			BAPH N 35 A_PlaySound("FRE052")
 			Goto See
 		Death:
-			BAPH N 70 A_PlaySound("FRE054")
-			BAPH N 70 A_PlaySound("FRE053")
+			BAPH N 140 A_PlaySound("FRE060")
 			BAPH O 5 A_FaceTarget
 			BAPH H 25 A_FaceTarget
 			BAPH B 5 A_FaceTarget
@@ -507,6 +506,7 @@ thing 208 "Barbat.OS v2.0 Phase I"
 
 	+SOLID
 	+SHOOTABLE
+	+NOBLOOD
 	+NOGRAVITY
 	+FLOAT
 	+DROPOFF
@@ -515,9 +515,9 @@ thing 208 "Barbat.OS v2.0 Phase I"
 	// MBF21 Flags
 	+BOSS
 
-	seesound "BOSSIT"
-	painsound "BOSPN"
-	deathsound "BOSDTH"
+	seesound "FRE058"
+	painsound "FRE060"
+	deathsound "FRE057"
 
 	States
 	{
@@ -1095,7 +1095,7 @@ thing 331 : thing 27 "Icon of Sin Eyes"
 	}
 }
 
-thing 333 "Barbat.OS 1.666"
+thing 333 "Barbat.OS v1.666"
 {
 	//$category Monsters/Boss
 	ednum 6125
@@ -1115,9 +1115,9 @@ thing 333 "Barbat.OS 1.666"
 	// MBF21 Flags
 	+FULLVOLSOUNDS
 
-	seesound "BOSSIT"
-	painsound "BOSPN"
-	deathsound "BOSDTH"
+	seesound "FRE059"
+	painsound "FRE060"
+	deathsound "FRE058"
 
 	States
 	{
@@ -1167,7 +1167,7 @@ thing 334 "Barbat.OS CPU Power Supply 1"
 	// MBF21 Flags
 	+FULLVOLSOUNDS
 
-	deathsound "BOSDTH"
+	deathsound "FRE057"
 
 	States
 	{
@@ -1320,6 +1320,8 @@ thing 340 : thing 208 "Barbat.OS v2.0 Phase II"
 	health 15000
 	speed 20
 
+	seesound "BSPACT"
+
 	States
 	{
 		See:
@@ -1448,6 +1450,8 @@ thing 342 : thing 341 "Barbat.OS v2.0 Phase IV"
 	+FULLVOLSOUNDS
 	+HIGHERMPROB
 
+	deathsound "FRE061"
+
 	States
 	{
 		See:
@@ -1465,11 +1469,13 @@ thing 342 : thing 341 "Barbat.OS v2.0 Phase IV"
 			Goto Chase
 		Death:
 			BARB O 10
-			BARB P 175 A_Scream
+			BARB P 90 A_Scream
 			BARB O 105
 			BARB P 5 A_Fall
 			BARB P 5 A_PlaySound("SPIDTH", 1)
-			BARB QRSTUVWXYZ 10 Bright
+			BARB QRS 10 Bright
+			BARB T 10 Bright A_RadiusDamage(128, 192)
+			BARB UVWXYZ 10 Bright
 			BARB [ 80
 			BARB [ -1 A_BrainDie
 			Stop
@@ -1523,6 +1529,7 @@ thing 344 "Guardian Drone"
 
 	+SOLID
 	+SHOOTABLE
+	+NOBLOOD
 	+NOGRAVITY
 	+FLOAT
 	+DROPOFF
@@ -1530,7 +1537,7 @@ thing 344 "Guardian Drone"
 
 	seesound "BSPSIT"
 	attacksound "PLASMA"
-	deathsound "BSPDTH"
+	deathsound "SPIDTH"
 
 	States
 	{
@@ -1565,8 +1572,11 @@ thing 344 "Guardian Drone"
 			GARD A 3
 			Goto See
 		Death:
-			GARD KL 8
-			GARD MNOPQR 8 Bright
+			GARD K 8 A_Scream
+			GARD L 8 A_Fall
+			GARD M 8 Bright
+			GARD N 8 Bright A_Explode
+			GARD OPQR 8 Bright 
 			GARD S -1
 			Stop
 	}
