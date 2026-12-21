@@ -200,7 +200,7 @@ map MAP14
 		"This neighborhood has likely been",
 		"evacutated by now. Or worse...",
 		"",
-		"You tread carefullyS through the quiet",
+		"You tread carefully through the quiet",
 		"tunnels as the sun sets up above."
 	interbackdrop = "CITYF02"
 	intermusic = "D_TEXT01"
