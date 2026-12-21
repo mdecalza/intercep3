@@ -1,82 +1,5 @@
 // CREDITS MAP + HIDDEN MAP
 
-map MAP01
-{
-	levelname = "Neo-Feudal"
-	author = "Jark"
-	label = "Credits"
-	levelpic = "CWILV01"
-	skytexture = "SKY-ST01"
-	music = "JRKMID01"  // MIDI: "In the Walls" by Saige <3
-	                    //       "Mech" by Psyrus_
-	                    //       "What is Love?" by Haddaway, Sequencer unknown, Edited by Jark
-	                    //       "Halfway" by Dial-up for Murder
-	                    //       "bluenipple" by Fookerton
-	                    //       "Subterranean Homesick Alien" by Radiohead, sequencer unknown
-	                    //       "You're Winner" by Lippeth
-	                    //       "SNES Jurassic Park Elevator Music" by Jon Dunn, sequenced by Sam Wolff, Edited by Jark
-	                    //       "jazzy2" by Fookerton
-	                    //       "Arthropod Machine" by Immorpher
-	                    //       "Easel" by Jimmy (origin: SIGIL)
-	                    //       "Brutal Schism" by Jimmy (origin: Eviternity)
-	                    //       "Pathogen" by Jimmy (origin: Jenesis)
-	partime = 0
-
-	intertext = "You've reached the end of the wad!",
-		"We hope that all of our years of",
-		"hard work has brought you hours of",
-		"joy. From the very bottom of",
-		"our hearts,",
-		"",
-		"Thank you for playing Interception III!",
-		"",
-		"-The Interceptors"
-	intertextsecret = "Wait a second, this was supposed",
-		"to be the end! Looks like the city's",
-		"made an exhibition of your adventures",
-		"to honor your heroism.",
-		"",
-		"As you wander the halls,",
-		"you can't help but feel that",
-		"these exhibits seem just a tad",
-		"too realistic..."
-	interbackdrop = "ASPHALT1"
-	intermusic = "D_TEXT01"
-
-	endgame = true
-	endcast = true
-
-	next = "MAP01"
-	nextsecret = "MAP02"
-}
-
-map MAP02
-{
-	levelname = "The Museum"
-	author = "Moustachio"
-	label = "Hidden"
-	levelpic = "CWILV02"
-	skytexture = "SKYM1"
-	music = "D_E0M2"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
-	partime = 0
-
-	intertext = "As you escape the museum,",
-		"you notice a striking feeling",
-		"of deja-vu. It's as if you've",
-		"stumbled back into that",
-		"nightmare once again.",
-		"",
-		"Ready to do it all over again,",
-		"hero?"
-	interbackdrop = "FLOOR3_3"
-	intermusic = "D_TEXT02"
-
-	endgame = true
-	endcast = true
-
-	next = "MAP11"
-}
-
 // EPISODE 1
 
 map MAP11
@@ -1050,4 +973,81 @@ map MAP67
 	music = "D_E6M7"  // MIDI: "Liquid Luck" by Jimmy (origin: BTSX)
 
 	next = "MAP66"
+}
+
+map MAP68
+{
+	levelname = "Neo-Feudal"
+	author = "Jark"
+	label = "Epilogue"
+	levelpic = "CWILV68"
+	skytexture = "SKY-ST01"
+	music = "JRKMID01"  // MIDI: "In the Walls" by Saige <3
+	                    //       "Mech" by Psyrus_
+	                    //       "What is Love?" by Haddaway, Sequencer unknown, Edited by Jark
+	                    //       "Halfway" by Dial-up for Murder
+	                    //       "bluenipple" by Fookerton
+	                    //       "Subterranean Homesick Alien" by Radiohead, sequencer unknown
+	                    //       "You're Winner" by Lippeth
+	                    //       "SNES Jurassic Park Elevator Music" by Jon Dunn, sequenced by Sam Wolff, Edited by Jark
+	                    //       "jazzy2" by Fookerton
+	                    //       "Arthropod Machine" by Immorpher
+	                    //       "Easel" by Jimmy (origin: SIGIL)
+	                    //       "Brutal Schism" by Jimmy (origin: Eviternity)
+	                    //       "Pathogen" by Jimmy (origin: Jenesis)
+	partime = 0
+
+	intertext = "You've reached the end of the wad!",
+		"We hope that all of our years of",
+		"hard work has brought you hours of",
+		"joy. From the very bottom of",
+		"our hearts,",
+		"",
+		"Thank you for playing Interception III!",
+		"",
+		"-The Interceptors"
+	intertextsecret = "Wait a second, this was supposed",
+		"to be the end! Looks like the city's",
+		"made an exhibition of your adventures",
+		"to honor your heroism.",
+		"",
+		"As you wander the halls,",
+		"you can't help but feel that",
+		"these exhibits seem just a tad",
+		"too realistic..."
+	interbackdrop = "ASPHALT1"
+	intermusic = "D_TEXT01"
+
+	endgame = true
+	endcast = true
+
+	next = "MAP68"
+	nextsecret = "MAP69"
+}
+
+map MAP69
+{
+	levelname = "The Museum"
+	author = "Moustachio"
+	label = "Hidden"
+	levelpic = "CWILV69"
+	skytexture = "SKYM1"
+	music = "D_HIDDEN"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
+	partime = 0
+
+	intertext = "As you escape the museum,",
+		"you notice a striking feeling",
+		"of deja-vu. It's as if you've",
+		"stumbled back into that",
+		"nightmare once again.",
+		"",
+		"Ready to do it all over again,",
+		"hero?"
+	interbackdrop = "FLOOR3_3"
+	intermusic = "D_TEXT02"
+
+	endgame = true
+	endcast = true
+
+	next = "MAP11"
 }

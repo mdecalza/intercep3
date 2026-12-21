@@ -1539,18 +1539,22 @@ thing 339 "Glass shard spawner"
 		Spawn:
 			TNT1 A 1
 			TNT1 A 0 {
-				A_Turn(30)
+				A_RandomJump(Death, 48)
+				A_Turn(43)
 				A_RandomJump(Death2, 64)
-				A_Turn(30)
+				A_Turn(43)
 				A_RandomJump(Death3, 96)
-				A_Turn(30)
+				A_Turn(43)
 				A_RandomJump(Death4, 112)
-				A_Turn(30)
+				A_Turn(43)
+				A_RandomJump(Death, 112)
+				A_Turn(43)
 				A_RandomJump(Death2, 112)
-				A_Turn(30)
+				A_Turn(43)
 				A_RandomJump(Death3, 96)
-				A_Turn(30)
+				A_Turn(43)
 				A_RandomJump(Death4, 64)
+				A_Turn(43)
 			}
 			Goto Death
 		Death:

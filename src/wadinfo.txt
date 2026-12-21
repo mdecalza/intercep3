@@ -2,8 +2,8 @@
 Advanced engine needed  : Engine compatible w/ UMAPINFO, MBF21, & DSDHACKED
 Primary purpose         : Single play + Co-op
 ===========================================================================
-Title                   : Interception III [WIP]
-Filename                : intercep3-WIP.wad
+Title                   : Interception III [Release Candidate 1]
+Filename                : intercep3-RC1.wad
 Release date            : December 21, 2026
 Author                  : The Interceptors
 Other Files By Author   : intercep.wad, intercep2.wad
@@ -34,24 +34,20 @@ Misc. Author Info       : The Interceptors are (in alphabetical order):
                           XenoNemesis (music)
                           Yisue (mapping)
 
-Description             : Interception III started development privately on
-                          August 19, 2021. To mark 5 years of work on this
-                          project, I've compiled a snapshot build of *most* of
-                          the work that's gone into this wad.
+Description             : Interception III is an adventurous megawad Designed
+                          by The Interceptors. Work on the resources started in
+                          private on August 19, 2021 before opening up to
+                          public contributions from the Doomworld community
+                          on May 18, 2024.
 
-                          I say most because some mappers are still working out
-                          their contributions. Think of this as an open beta
-                          or early release rather than a release candidate.
-
-                          The wad stands at 36 levels, including secret and
+                          The wad stands at 38 levels, including secret and
                           bonus levels. This behemoth will likely take you
                           hours to complete on a first playthrough and gets
-                          tough as hell.
+                          tough as hell. Please, feel free to use saves.
 
-                          That being said, I think the strengths of this
-                          project far outshine the difficulty and length.
                           Here stands a wad that embraces magnum opus syndrome,
                           asking you, the player, to invest a fair bit of time.
+                          This wad is best enjoyed 
 
 Additional Credits to   : Darman Macray for bespoke title, text, and
                           intermission themes.
@@ -70,6 +66,9 @@ Additional Credits to   : Darman Macray for bespoke title, text, and
                           DFF and valkiriforce for feedback during the
                           planning phase.
 
+                          Jark for making a ton of original textures for the
+                          credits map (on top of making the credits map).
+
                           Doomers Board for DBP37 resources.
                           Esselfortium & CC4 Team for cc4-tex.
                           an_mutt & Doomworld for misc-tex.
@@ -78,7 +77,7 @@ Additional Credits to   : Darman Macray for bespoke title, text, and
 ===========================================================================
 * What is included *
 
-New levels              : 33
+New levels              : 39
 Sounds                  : Yes
 Music                   : Yes
 Graphics                : Yes
@@ -91,8 +90,8 @@ Other files required    : None
 * Play Information *
 
 Game                    : Doom 2
-Map #                   : MAP01, MAP11-MAP17, MAP21-MAP25, MAP31-MAP36
-                          MAP41-MAP43, MAP45, MAP51-MAP56, MAP61-MAP67
+Map #                   : MAP01-MAP02, MAP11-MAP17, MAP21-MAP26, MAP31-MAP36
+                          MAP41-MAP45, MAP51-MAP56, MAP61-MAP67
 Single Player           : Designed for
 Cooperative 2-4 Player  : Designed for
 Deathmatch 2-4 Player   : No
@@ -105,11 +104,11 @@ Difficulty Settings     : Yes
 Base                    : Maps from scratch, textures and sprites pulled from
                           many different sources - see credits.txt for details
 Build Time              : Started Thursday, August 19, 2021, 2:29:05 AM
-                          Releasing Monday, December 21, 2026
+                          Released Monday, December 21, 2026
 Editor(s) used          : DoomTools, DECOHack, SLADE, Ultimate Doom Builder
 Known Bugs              : Lots - see Project Planner for details
 May Not Run With        : Non-MBF21-compatible ports
-Tested With             : DSDA-Doom 0.29.4, UZDoom 4.14.3
+Tested With             : DSDA-Doom 0.30.2, UZDoom 5.0.4, Odamex 12.1.0
 
 
 * Copyright / Permissions *
