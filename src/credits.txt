@@ -85,7 +85,7 @@ E2M1: FORCE MAJEURE by germicelli
 E2M2: SUB-SEA TELEPORTER RESEARCH by AlexEightch
  Music: * "Statics" by AlexEightch
 
- Geometry: AlexEightch, Moustachio (secret exit only)
+ Geometry: AlexEightch, Moustachio (secret exit)
  Combat: AlexEightch
  Detail: AlexEightch
  Testing: AlexEightch, Moustachio
@@ -141,7 +141,7 @@ E3M3: MANIFESTATION by sincity2100
 E3M4: AMONG ANTHILLS by FlamingoGazzoline
  Music: "its_cold_up_here.mid" by Ribbiks
 
- Geometry: FlamingoGazzoline
+ Geometry: FlamingoGazzoline, Moustachio (secret exit)
  Combat: FlamingoGazzoline
  Detail: FlamingoGazzoline
  Testing: FlamingoGazzoline, Moustachio
@@ -313,7 +313,7 @@ CREDITS MAP: NEO-FEUDAL by Jark
         "Brutal Schism" by Jimmy (origin: Eviternity)
         "Pathogen" by Jimmy (origin: Jenesis)
 
- Geometry: Jark
+ Geometry: Jark, Moustachio (secret exit)
  Combat: Jark
  Detail: Jark
  Testing: Jark, Moustachio
