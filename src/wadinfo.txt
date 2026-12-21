@@ -104,7 +104,7 @@ Difficulty Settings     : Yes
 Base                    : Maps from scratch, textures and sprites pulled from
                           many different sources - see credits.txt for details
 Build Time              : Started Thursday, August 19, 2021, 2:29:05 AM
-                          Released Monday, December 21, 2026
+                          Released Monday, December 21, 2026, 6:27:48 AM
 Editor(s) used          : DoomTools, DECOHack, SLADE, Ultimate Doom Builder
 Known Bugs              : Lots - see Project Planner for details
 May Not Run With        : Non-MBF21-compatible ports
