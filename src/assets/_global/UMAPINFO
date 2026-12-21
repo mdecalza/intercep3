@@ -688,18 +688,18 @@ map MAP43
 	interbackdrop = "CEIL5_7"
 	intermusic = "D_TEXT01"
 
-	next = "MAP45"
+	next = "MAP44"
 	nextsecret = "MAP45"
 }
 
-map MAP45
+map MAP44
 {
 	levelname = "The Demons' Portal"
 	author = "AlexEightch & Moustachio"
-	label = "E4M5"
-	levelpic = "CWILV45"
+	label = "E4M4"
+	levelpic = "CWILV44"
 	skytexture = "ALLBLACK"
-	music = "D_E4M5_0"
+	music = "D_E4M4_0"  // "Infimum" by Zachary Stephens (Ribbiks) (from Plutonia MIDI Pack)
 
 	bossaction = Deh_Actor_205, 15394, 4
 
@@ -722,6 +722,18 @@ map MAP45
 
 	endgame = true
 	endpic = "CREDIT"
+}
+
+map MAP45
+{
+	levelname = "Lost Outpost"
+	author = "Moustachio"
+	label = "E4M5"
+	levelpic = "CWILV45"
+	skytexture = "SKY5"
+	music = "D_E4M5"  // "Mythical" by Bloo
+
+	next = "MAP44"
 }
 
 // EPISODE 5

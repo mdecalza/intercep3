@@ -186,13 +186,21 @@ E4M3: DISPUTED TERRITORY by AlexEightch
  Detail: AlexEightch
  Testing: AlexEightch, Moustachio
 
-E4M5: BARBATOS' PORTAL by AlexEightch & Moustachio
+E4M4: THE DEMONS' PORTAL by AlexEightch & Moustachio
  Music: "Infimum" by Zachary "Ribbiks" Stephens (origin: Plutonia MIDI Pack MAP27)
 
  Geometry: AlexEightch, Moustachio
  Combat: Moustachio, AlexEightch
  Detail: AlexEightch
  Testing: Moustachio, AlexEightch
+
+E4M5: LOST OUTPOST by Moustachio
+ Music: "Mythical" by Bloo
+
+ Geometry: Moustachio
+ Combat: Moustachio
+ Detail: Moustachio
+ Testing: Moustachio
 
 E5M1: TEMPEST SEPULCHER by Blast98
  Music: "Drunken Jesus" by James Paddock (Jimmy)
@@ -274,7 +282,7 @@ E6M4: BLOWBACK by Beubeu and AlexEightch
  Detail: AlexEightch, Beubeu
  Testing: AlexEightch, Beubeu
 
-E6M5: THE FINAL DESCENT
+E6M5: THE FINAL DESCENT by AlexEightch, Moustachio, FlamingoGazzoline, and Razzmatazz!
  Music: "Echoes in the Afterglow" by Razzmatazz!
 
  Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
@@ -282,7 +290,7 @@ E6M5: THE FINAL DESCENT
  Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
 
-E6M6: INTERCEPTION III (a.k.a. BARBAT.OS)
+E6M6: INTERCEPTION III by Moustachio
  Music: "Interceptor" by Razzmatazz!
 
  Geometry: Moustachio
@@ -426,8 +434,13 @@ GLIDING IMP
 SNAKE IMP
  DECOHack: Moustachio
  Sounds: id Software
- Sprites: Id Software, Raven Software
+ Sprites: id Software, Raven Software
  Sprite Edit: Cyb, Vader, ItsNatureToDie
+
+GUARDIAN DRONE
+ DECOHack: Moustachio
+ Sounds: id Software
+ Sprites: Amuscaria, id Software, Raven Software
 
 
 -= BOSSES =-
@@ -439,13 +452,13 @@ THE DUKE OF HELL
 
 BAPHOMET
  DECOHack: Moustachio
- Sounds: 
- Sprites: 
+ Sounds: Moustachio, id Software
+ Sprites: Vader, DBThanatos
 
 BARBAT.OS
  DECOHack: Moustachio
- Sounds: 
- Sprites: 
+ Sounds: id Software
+ Sprites: Amuscaria, id Software, Raven Software
 
 
 -= ALLIES =-
@@ -498,6 +511,11 @@ HELL DUKE FLAME
  DECOHack: Moustachio
  Sounds: id Software
  Sprites: id Software
+
+GUARDIAN DRONE SHOT
+ DECOHack: Moustachio
+ Sounds: id Software
+ Sprites: Amuscaria, id Software, Raven Software
 
 
 -= DECORATIONS =-
@@ -1973,3 +1991,10 @@ Doom Text Generator by eevee for CWILV lumps
 paint.net & SLADE for Graphics
 FL Studio 20 & Audacity for sound effects
 Space Engine for Saturn render & size reference
+
+
+-= IN LOVING MEMORY =-
+
+Ivan De Calzadilla
+A Loving Father and Husband
+Nov 18, 1966 - March 5, 2026
