@@ -106,12 +106,14 @@ E2M4: HYDRO-COMPACTOR by FlamingoGazzoline
  Detail: FlamingoGazzoline
  Testing: FlamingoGazzoline, Moustachio
 
-E2M5: NEPTUNE'S CASTLE by Bendža M.
+E2M5: NEPTUNE'S CASTLE by Bendža M. and Moustachio
  Music: * "Angel" by Razzmatazz!
 
- Geometry: Bendža M.
- Combat: Bendža M.
- Detail: Bendža M.
+ Geometry: Bendža M, Moustachio (boss arena),
+           valkiriforce (portion of Interception MAP06 used),
+           cannonball (portion of Interception III E3M1 used)
+ Combat: Bendža M, Moustachio
+ Detail: Bendža M, Moustachio
  Testing: Bendža M, ChaseDoesItRight, Moustachio
 
 E3M1: ELEFTHERIA by cannonball
