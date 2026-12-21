@@ -612,7 +612,7 @@ map MAP43
 	intermusic = "D_TEXT01"
 
 	next = "MAP44"
-	nextsecret = "MAP45"
+	nextsecret = "MAP44"
 }
 
 map MAP44
@@ -645,18 +645,6 @@ map MAP44
 
 	endgame = true
 	endpic = "CREDIT"
-}
-
-map MAP45
-{
-	levelname = "Lost Outpost"
-	author = "Moustachio"
-	label = "E4M5"
-	levelpic = "CWILV45"
-	skytexture = "SKY5"
-	music = "D_E4M5"  // "Mythical" by Bloo
-
-	next = "MAP44"
 }
 
 // EPISODE 5
@@ -961,7 +949,7 @@ map MAP66
 	interbackdrop = "STN7BLK"
 	intermusic = "D_TEXT04"
 
-	next = "MAP01"
+	next = "MAP68"
 }
 
 map MAP67
