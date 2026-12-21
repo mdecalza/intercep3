@@ -9,7 +9,9 @@ PROJECT LEAD    Moustachio
 TITLE SCREEN * "If You Don't Intercept, No One Will" by Darman Macray
 INTERMISSION * "Triumph of the Interception Guy" by Darman Macray
 STORY TEXT 1 * "Enter The Exposition" by Darman Macray
-STORY TEXT 2    Story Theme from Interception by ForceTheDemo
+STORY TEXT 2    Story Theme from Interception by XenoNemesis
+STORY TEXT 3    Alternate Story Theme from Interception by XenoNemesis
+STORY TEXT 4    Title Theme from Interception by XenoNemesis
 
 * This track was bespoke for Interception III.
 
@@ -83,7 +85,7 @@ E2M1: FORCE MAJEURE by germicelli
 E2M2: SUB-SEA TELEPORTER RESEARCH by AlexEightch
  Music: * "Statics" by AlexEightch
 
- Geometry: AlexEightch
+ Geometry: AlexEightch, Moustachio (secret exit only)
  Combat: AlexEightch
  Detail: AlexEightch
  Testing: AlexEightch, Moustachio
@@ -283,10 +285,10 @@ E6M5: THE FINAL DESCENT
 E6M6: INTERCEPTION III (a.k.a. BARBAT.OS)
  Music: "Interceptor" by Razzmatazz!
 
- Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
- Combat: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
- Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
- Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
+ Geometry: Moustachio
+ Combat: Moustachio
+ Detail: Moustachio
+ Testing: Moustachio
 
 E6M7: THE PLUTONIUM IS GONE! by Bendža M.
  Music: "Liquid Luck" by Jimmy (origin: BTSX)
@@ -434,6 +436,16 @@ THE DUKE OF HELL
  DECOHack: Moustachio
  Sounds: Raven Software, Monolith Productions, DBThanatos, mitchanary, artninja, Moustachio
  Sprites: Amuscaria, Raven Software
+
+BAPHOMET
+ DECOHack: Moustachio
+ Sounds: 
+ Sprites: 
+
+BARBAT.OS
+ DECOHack: Moustachio
+ Sounds: 
+ Sprites: 
 
 
 -= ALLIES =-
