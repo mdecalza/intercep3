@@ -34,7 +34,7 @@ Misc. Author Info       : The Interceptors are (in alphabetical order):
                           XenoNemesis (music)
                           Yisue (mapping)
 
-Description             : Interception III is an adventurous megawad Designed
+Description             : Interception III is an adventurous megawad designed
                           by The Interceptors. Work on the resources started in
                           private on August 19, 2021 before opening up to
                           public contributions from the Doomworld community
@@ -47,7 +47,16 @@ Description             : Interception III is an adventurous megawad Designed
 
                           Here stands a wad that embraces magnum opus syndrome,
                           asking you, the player, to invest a fair bit of time.
-                          This wad is best enjoyed 
+                          This wad is best enjoyed over a long while with
+                          plenty of saves and lots of breaks.
+
+                          In the story, you start off in a future metropolis
+                          where you are sent back to the past by a rogue UAC
+                          AI that's been corrupted by the knowledge of Hell.
+                          You've got to get back to the future before all
+                          hope is lost.
+
+                          Happy Dooming!
 
 Additional Credits to   : Darman Macray for bespoke title, text, and
                           intermission themes.
