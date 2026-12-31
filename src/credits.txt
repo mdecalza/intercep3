@@ -24,7 +24,7 @@ E1M1: CENTRAL BUSINESS DISTRICT by Moustachio
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
- Testing: Moustachio
+ Testing: Moustachio, NuMetalManiak
 
 E1M2: STATION TO STATION by Moustachio
  Music: "Do It Again ft. Dwars" by Peter Lawrence (MegaSphere) & Dwars (Origin: Not Even Remotely Fair)
@@ -32,7 +32,7 @@ E1M2: STATION TO STATION by Moustachio
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
- Testing: Moustachio, DFF, valkiriforce, General Rainbow Bacon
+ Testing: Moustachio, DFF, valkiriforce, General Rainbow Bacon, NuMetalManiak
 
 E1M3: CORPORATE HELL II by sincity2100
  Music: "TeNaciTy" by Jimmy
@@ -40,7 +40,7 @@ E1M3: CORPORATE HELL II by sincity2100
  Geometry: sincity2100
  Combat: sincity2100
  Detail: sincity2100
- Testing: sincity2100, Moustachio
+ Testing: sincity2100, Moustachio, NuMetalManiak
 
 E1M4: CONTAINMENT FAILURE by Lina and AlexEightch
  Music: "Curse of The Avenger" by Varis Alpha
@@ -48,7 +48,7 @@ E1M4: CONTAINMENT FAILURE by Lina and AlexEightch
  Geometry: Lina, AlexEightch
  Combat: AlexEightch, Lina
  Detail: AlexEightch, Lina
- Testing: AlexEightch, Moustachio, Lina
+ Testing: AlexEightch, Moustachio, Lina, NuMetalManiak
 
 E1M5: 220 KPA ABOVE AND BELOW by Frank Harper
  Music: "Prototype - Extended" by James Paddock and Stuart Rynn
@@ -56,7 +56,7 @@ E1M5: 220 KPA ABOVE AND BELOW by Frank Harper
  Geometry: Frank Harper
  Combat: Frank Harper
  Detail: Frank Harper
- Testing: Frank Harper, Moustachio
+ Testing: Frank Harper, Moustachio, NuMetalManiak
 
 E1M6: ARCH-DISTRICT by rafael_farofa
  Music: "Casserole" by LewkForce (origin: Interception II MAP20)
@@ -64,7 +64,7 @@ E1M6: ARCH-DISTRICT by rafael_farofa
  Geometry: rafael_farofa
  Combat: rafael_farofa
  Detail: rafael_farofa
- Testing: rafael_farofa, Moustachio
+ Testing: rafael_farofa, Moustachio, NuMetalManiak
 
 E1M7: DIE GARRISON by Yisue
  Music: "Bloody Skies" by Maxime Tondreau
@@ -72,7 +72,7 @@ E1M7: DIE GARRISON by Yisue
  Geometry: Yisue
  Combat: Yisue
  Detail: Yisue
- Testing: Yisue, Moustachio
+ Testing: Yisue, Moustachio, NuMetalManiak
 
 E2M1: FORCE MAJEURE by germicelli
  Music: * "cardsoundcard" by germicelli
@@ -80,7 +80,7 @@ E2M1: FORCE MAJEURE by germicelli
  Geometry: germicelli
  Combat: germicelli
  Detail: germicelli
- Testing: germicelli, Moustachio
+ Testing: germicelli, Moustachio, NuMetalManiak
 
 E2M2: SUB-SEA TELEPORTER RESEARCH by AlexEightch
  Music: * "Statics" by AlexEightch
@@ -88,7 +88,7 @@ E2M2: SUB-SEA TELEPORTER RESEARCH by AlexEightch
  Geometry: AlexEightch, Moustachio (secret exit)
  Combat: AlexEightch
  Detail: AlexEightch
- Testing: AlexEightch, Moustachio
+ Testing: AlexEightch, Moustachio, NuMetalManiak
 
 E2M3: BENTHIC REFINERY by Blast98
  Music: "Underground Lake" by Stuart Rynn (stewboy)
@@ -96,7 +96,7 @@ E2M3: BENTHIC REFINERY by Blast98
  Geometry: Blast98
  Combat: Blast98
  Detail: Blast98
- Testing: Blast98, Moustachio
+ Testing: Blast98, Moustachio, NuMetalManiak
 
 E2M4: HYDRO-COMPACTOR by FlamingoGazzoline
  Music: "InBrain" by FlamingoGazzoline
@@ -104,7 +104,7 @@ E2M4: HYDRO-COMPACTOR by FlamingoGazzoline
  Geometry: FlamingoGazzoline
  Combat: FlamingoGazzoline
  Detail: FlamingoGazzoline
- Testing: FlamingoGazzoline, Moustachio
+ Testing: FlamingoGazzoline, Moustachio, NuMetalManiak
 
 E2M5: NEPTUNE'S CASTLE by Bendža M. and Moustachio
  Music: * "Angel" by Razzmatazz!
@@ -114,7 +114,7 @@ E2M5: NEPTUNE'S CASTLE by Bendža M. and Moustachio
            cannonball (portion of Interception III E3M1 used)
  Combat: Bendža M, Moustachio
  Detail: Bendža M, Moustachio
- Testing: Bendža M, ChaseDoesItRight, Moustachio
+ Testing: Bendža M, ChaseDoesItRight, Moustachio, NuMetalManiak
 
 E3M1: ELEFTHERIA by cannonball
  Music: "Dream Dweller" by Brayden Hart (AD_79)
@@ -122,7 +122,7 @@ E3M1: ELEFTHERIA by cannonball
  Geometry: cannonball
  Combat: cannonball
  Detail: cannonball
- Testing: cannonball, Moustachio
+ Testing: cannonball, Moustachio, NuMetalManiak
 
 E3M2: SACRED MYSTERIES by Salmon
  Music: "Remember when the land was barren" by LPad (origin: Nostalgia Zero)
@@ -130,7 +130,7 @@ E3M2: SACRED MYSTERIES by Salmon
  Geometry: Salmon
  Combat: Salmon
  Detail: Salmon
- Testing: Salmon, Moustachio
+ Testing: Salmon, Moustachio, NuMetalManiak
 
 E3M3: MANIFESTATION by sincity2100
  Music: "Kaguya" by Brayden Hart (AD_79) (origin: Akeldama MAP26)
@@ -138,7 +138,7 @@ E3M3: MANIFESTATION by sincity2100
  Geometry: sincity2100
  Combat: sincity2100
  Detail: sincity2100
- Testing: sincity2100, Moustachio
+ Testing: sincity2100, Moustachio, NuMetalManiak
 
 E3M4: AMONG ANTHILLS by FlamingoGazzoline
  Music: "its_cold_up_here.mid" by Ribbiks
@@ -146,7 +146,7 @@ E3M4: AMONG ANTHILLS by FlamingoGazzoline
  Geometry: FlamingoGazzoline, Moustachio (secret exit)
  Combat: FlamingoGazzoline
  Detail: FlamingoGazzoline
- Testing: FlamingoGazzoline, Moustachio
+ Testing: FlamingoGazzoline, Moustachio, NuMetalManiak
 
 E3M5: ROTTEN CORE by Razzmatazz!
  Music: * "The Veil of Dawn" by Razzmatazz!
@@ -154,7 +154,7 @@ E3M5: ROTTEN CORE by Razzmatazz!
  Geometry: Razzmatazz!
  Combat: Razzmatazz!
  Detail: Razzmatazz!
- Testing: Razzmatazz!, Moustachio
+ Testing: Razzmatazz!, Moustachio, NuMetalManiak
 
 E3M6: ARX TEMPORE PERDITA by Moustachio
  Music: * "Mystics and Machines" by XenoNemesis
@@ -162,7 +162,7 @@ E3M6: ARX TEMPORE PERDITA by Moustachio
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
- Testing: Moustachio
+ Testing: Moustachio, NuMetalManiak
 
 E4M1: BURY PICASSO by FlamingoGazzoline
  Music: "Too Many Spaghetti" by FlamingoGazzoline
@@ -170,7 +170,7 @@ E4M1: BURY PICASSO by FlamingoGazzoline
  Geometry: FlamingoGazzoline
  Combat: FlamingoGazzoline
  Detail: FlamingoGazzoline
- Testing: FlamingoGazzoline, Moustachio
+ Testing: FlamingoGazzoline, Moustachio, NuMetalManiak
 
 E4M2: HELL'S DENS by Bendža M.
  Music: * "Pluto's Gate" by numsOic
@@ -178,7 +178,7 @@ E4M2: HELL'S DENS by Bendža M.
  Geometry: Bendža M.
  Combat: Bendža M.
  Detail: Bendža M.
- Testing: Bendža M, Moustachio
+ Testing: Bendža M, Moustachio, NuMetalManiak
 
 E4M3: DISPUTED TERRITORY by AlexEightch
  Music: * "Variations on a Sleeping Paralysis Demon" by Stuart Rynn (stewboy)
@@ -186,7 +186,7 @@ E4M3: DISPUTED TERRITORY by AlexEightch
  Geometry: AlexEightch
  Combat: AlexEightch
  Detail: AlexEightch
- Testing: AlexEightch, Moustachio
+ Testing: AlexEightch, Moustachio, NuMetalManiak
 
 E4M4: THE DEMONS' PORTAL by AlexEightch & Moustachio
  Music: "Infimum" by Zachary "Ribbiks" Stephens (origin: Plutonia MIDI Pack MAP27)
@@ -194,7 +194,7 @@ E4M4: THE DEMONS' PORTAL by AlexEightch & Moustachio
  Geometry: AlexEightch, Moustachio
  Combat: Moustachio, AlexEightch
  Detail: AlexEightch
- Testing: Moustachio, AlexEightch
+ Testing: Moustachio, AlexEightch, NuMetalManiak, Effingham Huffnagel
 
 E5M1: TEMPEST SEPULCHER by Blast98
  Music: "Drunken Jesus" by James Paddock (Jimmy)
@@ -202,7 +202,7 @@ E5M1: TEMPEST SEPULCHER by Blast98
  Geometry: Blast98
  Combat: Blast98
  Detail: Blast98
- Testing: Blast98, Moustachio
+ Testing: Blast98, Moustachio, NuMetalManiak
 
 E5M2: VOID MADNESS by CBM, Amiga Angel, and Moustachio
  Music: "Hexen Guitar Theme" by XenoNemesis
@@ -210,7 +210,7 @@ E5M2: VOID MADNESS by CBM, Amiga Angel, and Moustachio
  Geometry: CBM & Amiga Angel, Moustachio
  Combat: Moustachio, CBM & Amiga Angel
  Detail: CBM & Amiga Angel, Moustachio
- Testing: Moustachio, CBM & Amiga Angel
+ Testing: Moustachio, CBM & Amiga Angel, NuMetalManiak
 
 E5M3: TERMINATED BLISS by Treehouseminis
  Music: "Aquifer" by Snaxalotl (origin: Abscission MAP02)
@@ -218,7 +218,7 @@ E5M3: TERMINATED BLISS by Treehouseminis
  Geometry: Treehouseminis
  Combat: Treehouseminis
  Detail: Treehouseminis
- Testing: Treehouseminis, Moustachio
+ Testing: Treehouseminis, Moustachio, NuMetalManiak
 
 E5M4: FEAR OF LIGHT by FlamingoGazzoline
  Music: "Frosty" by Grimosaur (origin: You Do Voodoo)
@@ -226,7 +226,7 @@ E5M4: FEAR OF LIGHT by FlamingoGazzoline
  Geometry: FlamingoGazzoline
  Combat: FlamingoGazzoline
  Detail: FlamingoGazzoline
- Testing: FlamingoGazzoline, Moustachio
+ Testing: FlamingoGazzoline, Moustachio, NuMetalManiak
 
 E5M5: AN UNLIKELY ALLY by Moustachio
  Music: "Lost Voyage" by Razzmatazz!
@@ -234,7 +234,7 @@ E5M5: AN UNLIKELY ALLY by Moustachio
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
- Testing: Moustachio
+ Testing: Moustachio, NuMetalManiak
 
 E5M6: THE VOID HATES YOU by AlexEightch
  Music: "The Pyramid" by Thyrbse (origin: Hell Revealed 2 MAP28)
@@ -242,7 +242,7 @@ E5M6: THE VOID HATES YOU by AlexEightch
  Geometry: AlexEightch
  Combat: AlexEightch
  Detail: AlexEightch
- Testing: AlexEightch, Moustachio
+ Testing: AlexEightch, Moustachio, NuMetalManiak
 
 E6M1: TICKET TO THE MOON by FlamingoGazzoline
  Music: "HeadBangrr" by FlamingoGazzoline
@@ -250,7 +250,7 @@ E6M1: TICKET TO THE MOON by FlamingoGazzoline
  Geometry: FlamingoGazzoline
  Combat: FlamingoGazzoline
  Detail: FlamingoGazzoline
- Testing: FlamingoGazzoline
+ Testing: FlamingoGazzoline, NuMetalManiak
 
 E6M2: COSMIC FACTORY by Blast98
  Music: "Earthglow" by Tristan Clark
@@ -258,7 +258,7 @@ E6M2: COSMIC FACTORY by Blast98
  Geometry: Blast98
  Combat: Blast98
  Detail: Blast98
- Testing: Blast98, Moustachio, AlexEightch
+ Testing: Blast98, Moustachio, AlexEightch, NuMetalManiak
 
 E6M3: MOONQUAKE by Salmon
  Music: "Main Code" by Korp
@@ -266,7 +266,7 @@ E6M3: MOONQUAKE by Salmon
  Geometry: Salmon
  Combat: Salmon
  Detail: Salmon
- Testing: Salmon, Moustachio
+ Testing: Salmon, Moustachio, NuMetalManiak
 
 E6M4: BLOWBACK by Beubeu and AlexEightch
  Music: "Where Am I" by Razzmatazz!
@@ -274,7 +274,7 @@ E6M4: BLOWBACK by Beubeu and AlexEightch
  Geometry: Beubeu, AlexEightch
  Combat: AlexEightch, Beubeu
  Detail: AlexEightch, Beubeu
- Testing: AlexEightch, Beubeu
+ Testing: AlexEightch, Beubeu, NuMetalManiak
 
 E6M5: THE FINAL DESCENT by AlexEightch, Moustachio, FlamingoGazzoline, and Razzmatazz!
  Music: "Echoes in the Afterglow" by Razzmatazz!
@@ -282,7 +282,7 @@ E6M5: THE FINAL DESCENT by AlexEightch, Moustachio, FlamingoGazzoline, and Razzm
  Geometry: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Combat: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
  Detail: AlexEightch, FlamingoGazzoline, Razzmatazz!, Moustachio
- Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!
+ Testing: Moustachio, AlexEightch, FlamingoGazzoline, Razzmatazz!, NuMetalManiak
 
 E6M6: INTERCEPTION III by Moustachio
  Music: "Interceptor" by Razzmatazz!
@@ -290,7 +290,7 @@ E6M6: INTERCEPTION III by Moustachio
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
- Testing: Moustachio
+ Testing: Moustachio, NuMetalManiak
 
 E6M7: THE PLUTONIUM IS GONE! by Bendža M.
  Music: "Liquid Luck" by Jimmy (origin: BTSX)
@@ -298,9 +298,9 @@ E6M7: THE PLUTONIUM IS GONE! by Bendža M.
  Geometry: Bendža M.
  Combat: Bendža M.
  Detail: Bendža M.
- Testing: Bendža M., Moustachio
+ Testing: Bendža M., Moustachio, NuMetalManiak
 
-CREDITS MAP: NEO-FEUDAL by Jark
+EPILOGUE: NEO-FEUDAL by Jark
  Music: "In the Walls" by Saige <3
         "Mech" by Psyrus_
         "What is Love?" by Haddaway, Sequencer unknown, Edited by Jark
@@ -318,15 +318,15 @@ CREDITS MAP: NEO-FEUDAL by Jark
  Geometry: Jark, Moustachio (secret exit)
  Combat: Jark
  Detail: Jark
- Testing: Jark, Moustachio
+ Testing: Jark, Moustachio, NuMetalManiak
 
-HIDDEN MAP: THE MUSEUM by Moustachio
+TEST: THE MUSEUM by Moustachio
  Music: "Casserole" by LewkForce (origin: Interception II MAP20)
 
  Geometry: Moustachio
  Combat: Moustachio
  Detail: Moustachio
- Testing: Moustachio, DFF, valkiriforce, General Rainbow Bacon
+ Testing: Moustachio, DFF, valkiriforce, General Rainbow Bacon, NuMetalManiak
 
 * This track was bespoke for Interception III.
 

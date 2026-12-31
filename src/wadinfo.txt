@@ -78,6 +78,8 @@ Additional Credits to   : Darman Macray for bespoke title, text, and
                           Jark for making a ton of original textures for the
                           credits map (on top of making the credits map).
 
+                          NuMetalManiak for a thorough testing of the full wad.
+
                           Doomers Board for DBP37 resources.
                           Esselfortium & CC4 Team for cc4-tex.
                           an_mutt & Doomworld for misc-tex.

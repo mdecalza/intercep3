@@ -325,7 +325,7 @@ map MAP25
 		"",
 		"Suddenly, you hear a familiar voice",
 		"speaking in a black tongue. A light",
-		"envelopes you... and you awake in",
+		"envelopes you... and you awaken in",
 		"a small cell.",
 		"",
 		"That force must have sent you",
@@ -1007,9 +1007,6 @@ map MAP68
 	interbackdrop = "ASPHALT1"
 	intermusic = "D_TEXT01"
 
-	endgame = true
-	endcast = true
-
 	next = "MAP68"
 	nextsecret = "MAP69"
 }
@@ -1018,7 +1015,7 @@ map MAP69
 {
 	levelname = "The Museum"
 	author = "Moustachio"
-	label = "Hidden"
+	label = "Test"
 	levelpic = "CWILV69"
 	skytexture = "SKYM1"
 	music = "D_HIDDEN"  // MIDI: "Casserole" by LewkForce (origin: Interception II MAP20)
@@ -1034,9 +1031,6 @@ map MAP69
 		"hero?"
 	interbackdrop = "FLOOR3_3"
 	intermusic = "D_TEXT02"
-
-	endgame = true
-	endcast = true
 
 	next = "MAP11"
 }
